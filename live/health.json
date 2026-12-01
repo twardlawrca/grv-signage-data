@@ -1,13 +1,19 @@
 {
   "source": "SC DPH · Georgia DPH · SAMHSA · CDC · U.S. and state government works",
   "license": "https://www.usa.gov/government-copyright",
-  "updated_at": "2026-11-24T00:03:47Z",
+  "updated_at": "2026-12-01T02:37:56Z",
   "items": [
     {
-      "text": "DPH Recognizes Public Health Professionals on Public Health Thank You Day",
-      "meta": "SC DPH · Nov 23",
-      "url": "https://dph.sc.gov/news/dph-recognizes-public-health-professionals-public-health-thank-you-day",
-      "day": "2026-11-23"
+      "text": "Free HIV/STD Testing Available Through DPH on World AIDS Day",
+      "meta": "SC DPH · Nov 30",
+      "url": "https://dph.sc.gov/news/free-hivstd-testing-available-through-dph-world-aids-day",
+      "day": "2026-11-30"
+    },
+    {
+      "text": "NOPR Chapter 511-9-2 “Emergency Medical Services”",
+      "meta": "Georgia DPH · Nov 30",
+      "url": "https://dph.georgia.gov/notices-regs-and-rule-making/2026-11-30/nopr-chapter-511-9-2-emergency-medical-services",
+      "day": "2026-11-30"
     },
     {
       "text": "Joint Statement: Loss of U.S. Measles Elimination Status",
@@ -16,22 +22,16 @@
       "day": "2026-11-17"
     },
     {
+      "text": "DPH Recognizes Public Health Professionals on Public Health Thank You Day",
+      "meta": "SC DPH · Nov 23",
+      "url": "https://dph.sc.gov/news/dph-recognizes-public-health-professionals-public-health-thank-you-day",
+      "day": "2026-11-23"
+    },
+    {
       "text": "DPH Confirms Three New Measles Cases",
       "meta": "Georgia DPH · Nov 10",
       "url": "https://dph.georgia.gov/press-releases/2026-11-10/dph-confirms-three-new-measles-cases",
       "day": "2026-11-10"
-    },
-    {
-      "text": "Rabid Animals Confirmed in Charleston and Spartanburg Counties; One Person and One Pet Exposed",
-      "meta": "SC DPH · Nov 19",
-      "url": "https://dph.sc.gov/news/rabid-animals-confirmed-charleston-and-spartanburg-counties-one-person-and-one-pet-exposed",
-      "day": "2026-11-19"
-    },
-    {
-      "text": "Flu Vaccination: The Best Protection Against the Flu",
-      "meta": "Georgia DPH · Nov 9",
-      "url": "https://dph.georgia.gov/press-releases/2026-11-09/flu-vaccination-best-protection-against-flu",
-      "day": "2026-11-09"
     }
   ]
 }
