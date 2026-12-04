@@ -1,14 +1,14 @@
 {
   "source": "U.S. Bureau of Labor Statistics · Federal Reserve Board · U.S. Energy Information Administration",
-  "updated_at": "2026-12-04T08:03:16Z",
+  "updated_at": "2026-12-04T20:59:48Z",
   "items": [
     {
       "key": "unemployment",
       "label": "Unemployment",
-      "value": "4.1%",
-      "raw": 4.1,
-      "asof": "October 2026",
-      "delta": "0.1 pt from September",
+      "value": "4%",
+      "raw": 4.0,
+      "asof": "November 2026",
+      "delta": "0.1 pt from October",
       "dir": "down",
       "note": "U.S. rate · Bureau of Labor Statistics"
     },
