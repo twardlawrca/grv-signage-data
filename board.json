@@ -77,5 +77,13 @@
       "order": ["compliments-kitchen", "this-week", "reflection", "healthy-habits", "food-facts"],
       "hosts": { "GRVTVMENU02": { "order": ["compliments-kitchen", "this-week", "reflection", "healthy-habits", "food-facts", "week-ahead"] } }
     }
+  },
+  "_readme_snow": "Animated snow (GRVTV 2.0 runtime 2.5.0 + GRVTV-Panels/v2/grvtv-snow.js): falls gently and settles only on designated ledges (card tops, the dock edge, corner evergreens), builds for about 4 minutes, holds, then a breeze clears it and the next cycle begins. Never covers words, logos, clocks, menus, trivia or directories; hides during an alert or a campaign overlay; reduced motion = a still dusting. enabled false = off everywhere (fail-closed: any mistake in this block also means off). schedule = MM-DD windows (Dec-Jan may cross New Year) or YYYY-MM-DD. level auto = each board's default (lobby, cafeteria, wellness standard; nursing, OP, Work Flex, family light), or off / light / standard / festive for every board. night light = one step quieter after dark, off = none at night, same = unchanged. hosts { \"HOST\": false } opts one board out; { \"HOST\": \"light\" } sets its level. CANARY (2026-12-07): level off + hosts { \"GRVTV-LOBBY\": \"standard\" } = snow on the lobby board only. To roll out to every 2.0 board: level auto, hosts {}.",
+  "snow": {
+    "enabled": true,
+    "schedule": [{ "start": "12-07", "end": "01-03" }],
+    "level": "off",
+    "night": "light",
+    "hosts": { "GRVTV-LOBBY": "standard" }
   }
 }
