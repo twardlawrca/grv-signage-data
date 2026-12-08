@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T14:27:06Z",
+  "generatedAt": "2026-12-08T20:15:05Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -3789,6 +3789,531 @@
             "headline": "Home of the Free. Because of the *Brave*.",
             "subline": "Thank you, veterans.",
             "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-impaired-driving-prevention-2026",
+      "name": "National Impaired Driving Prevention Month 2026",
+      "category": "awareness",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-08",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family",
+            "p-outpatient"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTVOPLOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-impaired-driving-month",
+          "type": "message",
+          "title": "National Impaired Driving Prevention Month",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "December 2026",
+            "headline": "National Impaired Driving *Prevention* *Month*",
+            "subline": "Make the choice to get home safely.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-impaired-driving-wheel",
+          "type": "message",
+          "title": "Never drive impaired",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "National Impaired Driving Prevention Month",
+            "headline": "Never get behind the wheel while *impaired*.",
+            "subline": "Driving under the influence of alcohol or drugs can have life-changing consequences. As holiday gatherings and celebrations take place throughout the month, we encourage everyone to plan ahead and make safe choices.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-impaired-driving-awareness",
+          "type": "message",
+          "title": "Prevention starts with awareness",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "National Impaired Driving Prevention Month",
+            "headline": "Prevention starts with *awareness*.",
+            "subline": "One responsible decision can help protect you, your loved ones, and everyone on the road.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-impaired-driving-call",
+          "type": "message",
+          "title": "Call 833-30-RECOVERY",
+          "durationSec": 14,
+          "props": {
+            "headline": "*833-30-RECOVERY*",
+            "subline": "If you or someone you love is struggling with substance use, call us today: 833-307-3268 · RecoveryCentersofAmerica.com",
+            "align": "center",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-why-family-support-matters-2026",
+      "name": "Why Family Support Matters",
+      "category": "community",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-08",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-why-family-cover",
+          "type": "image",
+          "title": "Why Family Support Matters",
+          "durationSec": 16,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-caregivers-family-photo",
+              "file": "caregivers-family-photo.jpg",
+              "sha256": "f89bae21aa3af5e23d0f57704341cd4471cd0dca927ab03fd0747a261b42ea2f",
+              "width": 896,
+              "height": 638
+            },
+            "eyebrow": "Family Support",
+            "headline": "Why *Family* Support *Matters*.",
+            "subline": "Recovery is a personal journey, but addiction affects more than one person. Families deserve understanding, guidance, and support, too.",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-why-family-impact",
+          "type": "message",
+          "title": "Addiction Impacts the Entire Family",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Family Support",
+            "headline": "Addiction Impacts the *Entire* *Family*.",
+            "subline": "When a loved one struggles with substance use, it can create stress, uncertainty, and strain on relationships. Families often carry a heavy emotional burden, and their well-being matters, too.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-why-family-heal",
+          "type": "list",
+          "title": "Family Support Helps Everyone Heal",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Family Support",
+            "headline": "Family Support Helps Everyone *Heal*.",
+            "subline": "Family education and support can help loved ones:",
+            "style": "bullets",
+            "columns": 1,
+            "theme": "navy",
+            "accent": "gold",
+            "items": [
+              {
+                "icon": "lightbulb",
+                "title": "Better understand addiction and recovery."
+              },
+              {
+                "icon": "chat",
+                "title": "Build healthier communication."
+              },
+              {
+                "icon": "shield",
+                "title": "Establish boundaries and find support."
+              }
+            ]
+          }
+        },
+        {
+          "id": "cnt-why-family-alone",
+          "type": "image",
+          "title": "You Don’t Have to Navigate This Alone",
+          "durationSec": 18,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-caregivers-family-photo",
+              "file": "caregivers-family-photo.jpg",
+              "sha256": "f89bae21aa3af5e23d0f57704341cd4471cd0dca927ab03fd0747a261b42ea2f",
+              "width": 896,
+              "height": 638
+            },
+            "eyebrow": "Family Support",
+            "headline": "You Don’t Have to Navigate This *Alone*.",
+            "subline": "RCA offers family education, coaching, webinars, and support groups to help loved ones feel more informed and supported throughout the recovery process.\nCall 833-30-RECOVERY",
+            "caption": "recoverycentersofamerica.com/family-events",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-bring-hope-home-2026",
+      "name": "Bring Hope Home (holiday season)",
+      "category": "awareness",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-08",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-outpatient"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVOPLOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-bring-hope-home-cover",
+          "type": "message",
+          "title": "Bring Hope Home",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "This holiday season",
+            "headline": "Bring *Hope* *Home*.",
+            "subline": "You don’t have to choose between getting help and being with your family this season.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-bring-hope-home-list",
+          "type": "message",
+          "title": "Your well-being deserves a place on your list",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Bring Hope Home",
+            "headline": "Your well-being deserves a place on your *list*.",
+            "subline": "The holidays are busy. Whatever you’re facing with addiction or mental health, Recovery Centers of America can help you find the care that fits your needs and your life.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-bring-hope-home-call",
+          "type": "message",
+          "title": "Here 24/7",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Bring Hope Home",
+            "headline": "Our team is here *24/7*.",
+            "subline": "Today is a good day for a fresh start. Call 833‑30‑RECOVERY (833‑307‑3268) for a free, confidential assessment.",
+            "align": "center",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-newsweek-best-2026",
+      "name": "Newsweek America’s Best Addiction Treatment Centers 2026",
+      "category": "community",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-08",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family",
+            "p-outpatient"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTVOPLOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-newsweek-choosing",
+          "type": "message",
+          "title": "Knowing where to turn matters",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Recognized year after year",
+            "headline": "When you’re choosing addiction treatment, knowing where to turn *matters*.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-newsweek-badge",
+          "type": "image",
+          "title": "Recognized year after year",
+          "durationSec": 16,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-newsweek-2026",
+              "file": "newsweek-2026-badge.webp",
+              "sha256": "b0febb188c2e490ae9efb4827d310c4a570db9207d68321c3db6b8f2c76fc8cd",
+              "width": 1000,
+              "height": 1000
+            },
+            "eyebrow": "Newsweek · 2026",
+            "headline": "Recognized *year* after *year*.",
+            "subline": "Named among Newsweek’s America’s Best Addiction Treatment Centers. Every year since 2020.",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-family-support-3-stage-2026",
+      "name": "Our 3-Stage Approach to Family Support",
+      "category": "community",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-11-30",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-famsupport-cover",
+          "type": "image",
+          "title": "Our 3-Stage Approach to Family Support",
+          "durationSec": 14,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-family-support-photo",
+              "file": "family-support-photo.jpg",
+              "sha256": "0105647435164c30392b9b8314412ba8fe5b042193daf60b947a885d61b47f3d",
+              "width": 1276,
+              "height": 906
+            },
+            "eyebrow": "Family Services",
+            "headline": "Our 3-Stage Approach to *Family* *Support*",
+            "subline": "Your questions may change as your loved one moves through recovery.",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-famsupport-connect",
+          "type": "message",
+          "title": "Connect & Educate",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Stage 1 of 3 · Family Support",
+            "headline": "Connect & *Educate*",
+            "subline": "Understanding addiction is the first step toward supporting your loved one. We help families find answers, access resources, and navigate recovery with confidence.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-famsupport-engage",
+          "type": "message",
+          "title": "Engage & Heal",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Stage 2 of 3 · Family Support",
+            "headline": "Engage & *Heal*",
+            "subline": "Recovery affects the entire family. We help loved ones strengthen communication, rebuild trust, and begin healing together.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-famsupport-plan",
+          "type": "message",
+          "title": "Plan & Sustain",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Stage 3 of 3 · Family Support",
+            "headline": "Plan & *Sustain*",
+            "subline": "Recovery doesn’t end when treatment does. We help families prepare for life after treatment with ongoing support, healthy boundaries, and tools for lasting recovery.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-famsupport-so-do-you",
+          "type": "image",
+          "title": "Your Loved One Deserves Support. So Do You.",
+          "durationSec": 18,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-family-support-photo",
+              "file": "family-support-photo.jpg",
+              "sha256": "0105647435164c30392b9b8314412ba8fe5b042193daf60b947a885d61b47f3d",
+              "width": 1276,
+              "height": 906
+            },
+            "eyebrow": "Family Support",
+            "headline": "Your Loved One Deserves Support. *So* *Do* *You.*              ",
+            "subline": "You don’t have to navigate your loved one’s recovery alone. From understanding addiction to rebuilding relationships and planning for the future, we’re here to support your family every step of the way.\nCall 833-30-RECOVERY",
+            "caption": "recoverycentersofamerica.com/family-services",
             "theme": "navy",
             "accent": "gold"
           }
