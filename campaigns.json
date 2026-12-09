@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:11:55Z",
+  "generatedAt": "2026-12-09T14:19:09Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -4096,6 +4096,294 @@
             "headline": "Your Loved One Deserves Support. *So* *Do* *You.*              ",
             "subline": "You don’t have to navigate your loved one’s recovery alone. From understanding addiction to rebuilding relationships and planning for the future, we’re here to support your family every step of the way.\nCall 833-30-RECOVERY",
             "caption": "recoverycentersofamerica.com/family-services",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-7oh-federal-ban-2026",
+      "name": "7-OH federal ban (Dec 9, 2026) · Dr. Jason Kirby",
+      "category": "awareness",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-09",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family",
+            "p-outpatient"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTVOPLOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-rca-7oh-ban-law",
+          "type": "message",
+          "title": "7-OH is now a Schedule I drug",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "New federal law · December 9, 2026",
+            "headline": "7-OH is now a *Schedule* *I* drug.",
+            "subline": "Concentrated and synthetic 7-OH (7-hydroxymitragynine) products can no longer be sold. Making, selling or possessing them without a DEA registration is now illegal under federal law.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-rca-7oh-ban-video",
+          "type": "video",
+          "title": "7-OH Federal Ban: What You Need to Know (Dr. Jason Kirby, CMO, 38 s, captioned, silent)",
+          "durationSec": 39,
+          "props": {
+            "src": "https://rca-grv-demo.netlify.app/rca/rca-7oh-ban-kirby-38s.mp4",
+            "fit": "cover",
+            "posterAsset": {
+              "id": "ast-rca-7oh-ban-kirby-poster",
+              "file": "rca-7oh-ban-kirby-poster.jpg",
+              "sha256": "3d0d3ede8fc528af98b0f9d9c38ebb1a257a7a3ff563baaa78efa4b526bcf1cd",
+              "width": 1920,
+              "height": 1080
+            }
+          }
+        },
+        {
+          "id": "cnt-rca-7oh-ban-withdrawal",
+          "type": "list",
+          "title": "Stopping 7-OH can mean opioid withdrawal",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "7-OH withdrawal",
+            "headline": "Stopping 7-OH can mean opioid *withdrawal*.",
+            "subline": "Daily use can bring withdrawal within hours of stopping or running out:",
+            "style": "bullets",
+            "columns": 2,
+            "theme": "navy",
+            "accent": "gold",
+            "items": [
+              {
+                "icon": "user",
+                "title": "Intense body aches"
+              },
+              {
+                "icon": "wave",
+                "title": "Sweats and chills"
+              },
+              {
+                "icon": "stethoscope",
+                "title": "Nausea and vomiting"
+              },
+              {
+                "icon": "brain",
+                "title": "Anxiety"
+              },
+              {
+                "icon": "bed",
+                "title": "Sleepless nights"
+              },
+              {
+                "icon": "refresh",
+                "title": "Powerful cravings"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cnt-rca-7oh-ban-alone",
+          "type": "message",
+          "title": "Don’t go through it alone",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Stopping safely",
+            "headline": "Don’t go through it *alone*.",
+            "subline": "Medically supervised withdrawal management can help you stop safely. Talk with a healthcare professional, ideally before your supply runs out, and don’t replace 7-OH with other opioids or pills from unknown sources.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-rca-7oh-ban-call",
+          "type": "message",
+          "title": "Call 833-30-RECOVERY",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Help is available 24/7",
+            "headline": "*833‑30‑RECOVERY*",
+            "subline": "If this is you or someone you love, please call us today: 833‑307‑3268. Our admissions team is here 24/7 to talk through withdrawal and treatment options.",
+            "align": "center",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-kratom-7oh-harris-2026",
+      "name": "Kratom and 7-OH · Dr. Jeff Harris (RCA at Greenville)",
+      "category": "awareness",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-09",
+        "endsOn": "2027-01-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family",
+            "p-outpatient"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTVOPLOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-rca-kratom-video",
+          "type": "video",
+          "title": "What we’re seeing with kratom and 7-OH (Dr. Jeff Harris, GRV Medical Director, 73 s, captioned, silent)",
+          "durationSec": 73,
+          "props": {
+            "src": "https://rca-grv-demo.netlify.app/rca/rca-kratom-harris-73s.mp4",
+            "fit": "cover",
+            "posterAsset": {
+              "id": "ast-rca-kratom-harris-poster",
+              "file": "rca-kratom-harris-poster.jpg",
+              "sha256": "9ead3db0590afa1faa3fe57f76f42b38fa4f4cc0dd7fd647b652f6897b300c1f",
+              "width": 1920,
+              "height": 1080
+            }
+          }
+        },
+        {
+          "id": "cnt-rca-kratom-what",
+          "type": "list",
+          "title": "Kratom: marketed as natural, not FDA-approved",
+          "durationSec": 18,
+          "props": {
+            "eyebrow": "Substance guide · Kratom",
+            "headline": "Marketed as natural. *Not* FDA-approved.",
+            "subline": "The FDA warns of serious risks, including dependence and withdrawal.",
+            "style": "bullets",
+            "columns": 1,
+            "theme": "navy",
+            "accent": "gold",
+            "items": [
+              {
+                "icon": "leaf",
+                "title": "A plant product with stimulant and opioid-like effects",
+                "text": "Sold as powder, capsules, tea and extracts."
+              },
+              {
+                "icon": "brain",
+                "title": "Acts on the same receptor as opioids",
+                "text": "The mu-opioid receptor, targeted by heroin, fentanyl and oxycodone."
+              },
+              {
+                "icon": "shield",
+                "title": "Concentrated 7-OH is far more potent",
+                "text": "Since December 9, 2026, it is a Schedule I drug under federal law."
+              }
+            ]
+          }
+        },
+        {
+          "id": "cnt-rca-kratom-signs",
+          "type": "list",
+          "title": "Kratom: know the warning signs",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Substance guide · Kratom",
+            "headline": "Know the warning *signs*.",
+            "subline": "Withdrawal often begins within 6⁠–⁠12 hours, peaks at 24⁠–⁠72 hours, and acute symptoms last 6⁠–⁠10 days.",
+            "style": "bullets",
+            "columns": 2,
+            "theme": "navy",
+            "accent": "gold",
+            "items": [
+              {
+                "icon": "refresh",
+                "title": "Escalating daily use"
+              },
+              {
+                "icon": "scale",
+                "title": "Not being able to cut back"
+              },
+              {
+                "icon": "clock",
+                "title": "Anxiety or restlessness between doses"
+              },
+              {
+                "icon": "bed",
+                "title": "Disturbed sleep"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cnt-rca-kratom-care",
+          "type": "message",
+          "title": "Care for every need",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Recovery Centers of America",
+            "headline": "Care for every *need*.",
+            "subline": "Recovery Centers of America offers every level of care, from outpatient treatment with medication (MAT) to inpatient detox and residential treatment. Same-day assessments: call 833‑30‑RECOVERY (833‑307‑3268).",
+            "align": "left",
             "theme": "navy",
             "accent": "gold"
           }
