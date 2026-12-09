@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:19:09Z",
+  "generatedAt": "2026-12-09T21:18:38Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -4386,6 +4386,70 @@
             "align": "left",
             "theme": "navy",
             "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-grv-exhale",
+      "name": "RCA GRV | EXHALE · Morning Ease (silent nature cooldown, 80 s 4K)",
+      "category": "community",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-09",
+        "endsOn": "2027-12-31",
+        "dailyFrom": "09:00",
+        "dailyTo": "19:30",
+        "everyMin": 120
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-grv-exhale-morning-ease",
+          "type": "video",
+          "title": "EXHALE · Morning Ease (80 s, 3840x2160, no audio track; Pexels 32650089 / 6918262 / 33025922)",
+          "durationSec": 80,
+          "props": {
+            "src": "https://rca-grv-demo.netlify.app/rca/grv-exhale-morning-ease-80s-4k-silent.mp4",
+            "fit": "cover",
+            "posterAsset": {
+              "id": "ast-grv-exhale-morning-ease-poster",
+              "file": "grv-exhale-morning-ease-poster.jpg",
+              "sha256": "42ffffc3dac5ebd19e7489cb30d765fafb235059fabeb44cb56140ae66ab7f14",
+              "width": 3840,
+              "height": 2160
+            }
           }
         }
       ]
