@@ -1,6 +1,6 @@
 {
   "source": "U.S. Bureau of Labor Statistics · Federal Reserve Board · U.S. Energy Information Administration",
-  "updated_at": "2026-12-09T11:42:16Z",
+  "updated_at": "2026-12-10T03:20:34Z",
   "items": [
     {
       "key": "unemployment",
@@ -27,7 +27,7 @@
       "label": "Fed funds rate",
       "value": "3.89%",
       "raw": 3.89,
-      "asof": "December 7",
+      "asof": "December 8",
       "delta": "unchanged",
       "dir": "flat",
       "note": "Effective rate · Federal Reserve"
@@ -37,7 +37,7 @@
       "label": "10-year Treasury",
       "value": "5.01%",
       "raw": 5.01,
-      "asof": "December 7",
+      "asof": "December 8",
       "delta": "unchanged",
       "dir": "flat",
       "note": "Yield · Federal Reserve H.15"
