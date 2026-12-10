@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:18:38Z",
+  "generatedAt": "2026-12-10T16:02:13Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -3131,74 +3131,6 @@
       ]
     },
     {
-      "id": "cmp-grv-alumni-hockey-2026",
-      "name": "Greenville Alumni Hockey Night · GRV Swamp Rabbits (real-footage video spot)",
-      "category": "community",
-      "priority": "normal",
-      "status": "active",
-      "schedule": {
-        "startsOn": "2026-11-05",
-        "endsOn": "2026-11-21",
-        "endsAt": "15:30"
-      },
-      "rotation": {
-        "slideSec": 18,
-        "defaultSec": 180,
-        "includeDefault": true
-      },
-      "targets": {
-        "rule": {
-          "mode": "select",
-          "facilityIds": [
-            "grv"
-          ],
-          "buildingIds": [],
-          "unitIds": [],
-          "unitKinds": [],
-          "profileIds": [
-            "p-lobby",
-            "p-family",
-            "p-outpatient",
-            "p-workflex"
-          ]
-        },
-        "deviceIds": [
-          "GRVTV-LOBBY",
-          "GRVTVFAMRM01",
-          "GRVTVFAMRM02",
-          "GRVTVOPLOBBY",
-          "GRVTVA123"
-        ],
-        "facilityCodes": [
-          "GRV"
-        ],
-        "buildingCodes": [],
-        "unitCodes": []
-      },
-      "organization": "Recovery Centers of America",
-      "slides": [
-        {
-          "id": "cnt-grv-alumni-hockey-2026-video",
-          "type": "video",
-          "title": "Greenville Alumni Hockey Night · real-footage spot (18 s, silent, register QR)",
-          "durationSec": 18,
-          "props": {
-            "src": "GRVTV-Assets/video/alumni-hockey-2026.mp4",
-            "fit": "cover",
-            "takeover": true,
-            "posterAsset": {
-              "id": "ast-grv-alumni-hockey-2026-poster",
-              "file": "alumni-hockey-2026-poster.jpg",
-              "sha256": "c1a251c83ad02ad89ca75b03da35f2bf043f8c0f9674492a46f02d73b4eaee30",
-              "width": 960,
-              "height": 540
-            },
-            "caption": "Register: extended.recoverycentersofamerica.com/event-grv-hockey-0"
-          }
-        }
-      ]
-    },
-    {
       "id": "cmp-rca-family-caregivers-month-2026",
       "name": "National Family Caregivers Month · Three Ways We Support Families in Recovery",
       "category": "awareness",
@@ -4275,14 +4207,29 @@
           "profileIds": [
             "p-lobby",
             "p-family",
-            "p-outpatient"
+            "p-outpatient",
+            "p-nursing",
+            "p-cafeteria"
           ]
         },
         "deviceIds": [
           "GRVTV-LOBBY",
           "GRVTVFAMRM01",
           "GRVTVFAMRM02",
-          "GRVTVOPLOBBY"
+          "GRVTVOPLOBBY",
+          "GRVTV-ACAFE",
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R"
         ],
         "facilityCodes": [
           "GRV"
