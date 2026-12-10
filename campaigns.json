@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:12:46Z",
+  "generatedAt": "2026-12-10T18:22:29Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -4389,6 +4389,75 @@
           "durationSec": 80,
           "props": {
             "src": "https://rca-grv-demo.netlify.app/rca/grv-exhale-morning-ease-80s-4k-silent-v2.mp4",
+            "fit": "cover",
+            "posterAsset": {
+              "id": "ast-grv-exhale-morning-ease-poster-v2",
+              "file": "grv-exhale-morning-ease-poster-v2.jpg",
+              "sha256": "982daee8850797043348ebe6a96fdf7d761c5b2de9ca79db8c4983a2423e3b06",
+              "width": 3840,
+              "height": 2160
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-grv-exhale-session-morning",
+      "name": "RCA GRV | EXHALE · Morning Ease session (silent, 11.5 min, 4K, side-loaded)",
+      "category": "community",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-10",
+        "endsOn": "2027-12-31",
+        "dailyFrom": "10:00",
+        "dailyTo": "10:30",
+        "everyMin": 720
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family"
+          ],
+          "hostIds": [
+            "GRVTV-LOBBY",
+            "GRVTVFAMRM01",
+            "GRVTVFAMRM02"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-grv-exhale-morning-ease-session",
+          "type": "video",
+          "title": "EXHALE · Morning Ease session (688.6 s, 3840x2160, no audio track; 26 Pexels shots, record footage/SOURCES.md)",
+          "durationSec": 689,
+          "props": {
+            "src": "exhale/grv-exhale-morning-ease-session-4k-silent-v1.mp4",
             "fit": "cover",
             "posterAsset": {
               "id": "ast-grv-exhale-morning-ease-poster-v2",
