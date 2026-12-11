@@ -1,17 +1,22 @@
 {
   "source": "Wikipedia · In the news · CC BY-SA 4.0",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "updated_at": "2026-12-10T23:08:22Z",
+  "updated_at": "2026-12-11T15:24:25Z",
   "items": [
+    {
+      "text": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+      "day": "2026-12-11"
+    },
+    {
+      "text": "Gadi Eisenkot becomes Prime Minister of Israel following a general election and the formation of a coalition government.",
+      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+      "day": "2026-12-11"
+    },
     {
       "text": "Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election.",
       "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
-      "day": "2026-12-10"
-    },
-    {
-      "text": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950.",
-      "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
-      "day": "2026-12-10"
+      "day": "2026-12-11"
     }
   ]
 }
