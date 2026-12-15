@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:03:06Z",
+  "generatedAt": "2026-12-15T12:56:54Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -4471,6 +4471,127 @@
               "width": 3840,
               "height": 2160
             }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-protect-recovery-holidays-2026",
+      "name": "Protect Your Recovery This Holiday Season",
+      "category": "awareness",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-14",
+        "endsOn": "2027-01-02"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-protect-recovery-cover",
+          "type": "image",
+          "title": "Protect your recovery this holiday season",
+          "durationSec": 18,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-protect-recovery-holiday-photo",
+              "file": "protect-recovery-holiday-photo.jpg",
+              "sha256": "322d1a421e6dbee93049e5e6ba00f434a707ec475149cecc34364551b51812ad",
+              "width": 1320,
+              "height": 943
+            },
+            "eyebrow": "This holiday season",
+            "headline": "Protect your *recovery* this holiday season.",
+            "subline": "The holidays can bring joy and connection, but they can also bring stress, difficult emotions, changes in routine, and situations that may challenge your recovery.",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-protect-recovery-ways",
+          "type": "list",
+          "title": "Protecting your recovery can mean",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Protect your recovery",
+            "headline": "Protecting your *recovery* can mean:",
+            "style": "bullets",
+            "columns": 1,
+            "theme": "navy",
+            "accent": "gold",
+            "items": [
+              {
+                "icon": "shield",
+                "title": "Setting boundaries."
+              },
+              {
+                "icon": "users",
+                "title": "Staying connected to your support system."
+              },
+              {
+                "icon": "calendar",
+                "title": "Making a plan before gatherings."
+              },
+              {
+                "icon": "heart",
+                "title": "Giving yourself permission to step away when you need to."
+              }
+            ]
+          }
+        },
+        {
+          "id": "cnt-protect-recovery-alone",
+          "type": "message",
+          "title": "You don’t have to navigate the holiday season alone",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Most importantly",
+            "headline": "You don’t have to navigate the holiday season *alone*.",
+            "subline": "Prioritize the people, routines, and resources that help you stay grounded and focused on your recovery.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-protect-recovery-call",
+          "type": "message",
+          "title": "Call 833-30-RECOVERY",
+          "durationSec": 14,
+          "props": {
+            "headline": "*833-30-RECOVERY*",
+            "subline": "If you or someone you love is struggling with substance use, call us today: 833‑307‑3268 · RecoveryCentersofAmerica.com",
+            "align": "center",
+            "theme": "navy",
+            "accent": "gold"
           }
         }
       ]
