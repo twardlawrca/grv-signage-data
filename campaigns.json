@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:56:54Z",
+  "generatedAt": "2026-12-15T15:22:02Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -4592,6 +4592,106 @@
             "align": "center",
             "theme": "navy",
             "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-grv-relias-training-due-2026",
+      "name": "Relias 2026 compliance training due Dec 31 (staff)",
+      "category": "employee",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-15",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-cafeteria",
+            "p-nursing"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-ACAFE",
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-relias-2026-due",
+          "type": "message",
+          "title": "2026 compliance training is due December 31",
+          "durationSec": 14,
+          "props": {
+            "eyebrow": "Staff reminder · Relias",
+            "headline": "2026 compliance training is due *December 31*.",
+            "subline": "We’re in the home stretch. Open Relias, finish anything still open, and put training time on your calendar if you need it.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-relias-2026-check",
+          "type": "list",
+          "title": "Check Assignments, then Training Plans",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Staff reminder · Relias",
+            "headline": "In Relias, check *Assignments → Training Plans*:",
+            "style": "bullets",
+            "columns": 1,
+            "theme": "navy",
+            "accent": "gold",
+            "items": [
+              {
+                "icon": "clipboard",
+                "title": "Monthly and annual training."
+              },
+              {
+                "icon": "check",
+                "title": "Competencies."
+              },
+              {
+                "icon": "users",
+                "title": "Quizzes for live trainings."
+              },
+              {
+                "icon": "chat",
+                "title": "Questions? Ask the training team."
+              }
+            ]
           }
         }
       ]
