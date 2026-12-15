@@ -1,7 +1,13 @@
 {
   "source": "recoverycentersofamerica.com WP REST (categories 274,291)",
-  "updated_at": "2026-12-14T14:16:50Z",
+  "updated_at": "2026-12-15T12:01:40Z",
   "items": [
+    {
+      "title": "Behavioral Health Business: How RCA Is Preparing Patients for 2027 Medicaid Changes",
+      "date": "2026-12-14T13:23:33",
+      "excerpt": "Behavioral Health Business led its look at how addiction treatment providers are preparing for 2027 with insights from Dr. Jason Kirby, chief medical officer at…",
+      "url": "https://recoverycentersofamerica.com/news/bhb-medicaid-2027-jason-kirby/"
+    },
     {
       "title": "FOX 5 DC: What the Synthetic Kratom Ban Means for Families, Explained by RCA at Capital Region CEO Elyssia Stratton",
       "date": "2026-12-10T14:33:43",
@@ -43,12 +49,6 @@
       "date": "2026-11-30T17:36:53",
       "excerpt": "Parade turned to Peter Vernig, Ph.D., a psychologist and vice president of mental health services at Recovery Centers of America, to explain radical acceptance and…",
       "url": "https://recoverycentersofamerica.com/news/parade-radical-acceptance-peter-vernig/"
-    },
-    {
-      "title": "Recovery Centers of America at Mount Dora Expands Insurance Access with Aetna and Cigna",
-      "date": "2026-11-11T12:22:18",
-      "excerpt": "New Aetna and Cigna/Evernorth agreements expand further access to addiction treatment, bringing the total to an estimated 2 million commercially covered lives in Central Florida.Recovery…",
-      "url": "https://recoverycentersofamerica.com/news/rca-mount-dora-aetna-cigna/"
     }
   ]
 }
