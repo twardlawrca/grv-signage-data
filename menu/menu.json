@@ -12238,14 +12238,8 @@
       "featured": true
      },
      {
-      "name": "Pretzel & Mustard",
-      "src": "Pretzel & Mustard",
-      "kind": "accompaniment",
-      "codes": []
-     },
-     {
-      "name": "Dumplings",
-      "src": "Dumplings",
+      "name": "Pretzel & Mustard Dumplings",
+      "src": "Pretzel & Mustard / Dumplings",
       "kind": "side",
       "codes": []
      },
@@ -13617,6 +13611,13 @@
     "applied": true,
     "where": "hours.byDate (timing only; never shown on screen)"
    }
+  },
+  {
+   "at": "2026-12-16",
+   "by": "Tevin Wardlaw (Regional IT): 'fix the Dec 20 dumplings split'",
+   "dates": "2026-12-20",
+   "change": "lunch: 'Pretzel & Mustard' + 'Dumplings' (one dish printed over two lines on dec 14-26.pdf) -> one side 'Pretzel & Mustard Dumplings'",
+   "evidence": "Dietary's laminated German Christmas Meal card: 'Pretzel-and-Mustard Dumplings'"
   }
  ]
 }
