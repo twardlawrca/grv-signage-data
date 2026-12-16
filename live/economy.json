@@ -1,6 +1,6 @@
 {
   "source": "U.S. Bureau of Labor Statistics · Federal Reserve Board · U.S. Energy Information Administration",
-  "updated_at": "2026-12-15T14:10:18Z",
+  "updated_at": "2026-12-16T08:42:33Z",
   "items": [
     {
       "key": "unemployment",
@@ -27,7 +27,7 @@
       "label": "Fed funds rate",
       "value": "4.14%",
       "raw": 4.14,
-      "asof": "December 11",
+      "asof": "December 14",
       "delta": "unchanged",
       "dir": "flat",
       "note": "Effective rate · Federal Reserve"
@@ -35,25 +35,25 @@
     {
       "key": "treasury10",
       "label": "10-year Treasury",
-      "value": "4.88%",
-      "raw": 4.88,
-      "asof": "December 11",
-      "delta": "0.05 pt from Dec 10",
+      "value": "4.86%",
+      "raw": 4.86,
+      "asof": "December 14",
+      "delta": "0.02 pt from Dec 11",
       "dir": "down",
       "note": "Yield · Federal Reserve H.15"
     },
     {
       "key": "gas",
       "label": "Regular gas",
-      "value": "$3.46",
-      "raw": 3.464,
-      "asof": "Week of December 7",
-      "asofDate": "2026-12-07",
-      "delta": "0.04 from last week",
+      "value": "$3.39",
+      "raw": 3.393,
+      "asof": "Week of December 14",
+      "asofDate": "2026-12-14",
+      "delta": "0.07 from last week",
       "dir": "down",
-      "note": "Lower Atlantic $3.23 · EIA, U.S. average",
-      "prev": 3.505,
-      "prevDate": "2026-11-30"
+      "note": "Lower Atlantic $3.17 · EIA, U.S. average",
+      "prev": 3.464,
+      "prevDate": "2026-12-07"
     }
   ]
 }

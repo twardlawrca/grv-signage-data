@@ -1,8 +1,26 @@
 {
   "source": "SC DPH · Georgia DPH · SAMHSA · CDC · U.S. and state government works",
   "license": "https://www.usa.gov/government-copyright",
-  "updated_at": "2026-12-15T14:10:18Z",
+  "updated_at": "2026-12-16T08:43:34Z",
   "items": [
+    {
+      "text": "DPH News Release - Increasing Flu Activity in Georgia",
+      "meta": "Georgia DPH · Dec 15",
+      "url": "https://dph.georgia.gov/press-releases/2026-12-15/dph-news-release-increasing-flu-activity-georgia",
+      "day": "2026-12-15"
+    },
+    {
+      "text": "Rabid Skunk Confirmed in Lancaster County; Two Pets Exposed",
+      "meta": "SC DPH · Dec 14",
+      "url": "https://dph.sc.gov/news/rabid-skunk-confirmed-lancaster-county-two-pets-exposed",
+      "day": "2026-12-14"
+    },
+    {
+      "text": "Joint Statement: Loss of U.S. Measles Elimination Status",
+      "meta": "CDC · Nov 17",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=766843",
+      "day": "2026-11-17"
+    },
     {
       "text": "Renal Dialysis Advisory Council to Meet Tuesday, Dec. 15, 2026",
       "meta": "SC DPH · Dec 14",
@@ -14,24 +32,6 @@
       "meta": "Georgia DPH · Nov 30",
       "url": "https://dph.georgia.gov/notices-regs-and-rule-making/2026-11-30/nopr-chapter-511-9-2-emergency-medical-services",
       "day": "2026-11-30"
-    },
-    {
-      "text": "Joint Statement: Loss of U.S. Measles Elimination Status",
-      "meta": "CDC · Nov 17",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=766843",
-      "day": "2026-11-17"
-    },
-    {
-      "text": "Renal Dialysis Advisory Council Meeting - Dec. 15, 2026",
-      "meta": "SC DPH · Dec 14",
-      "url": "https://dph.sc.gov/events/renal-dialysis-advisory-council-meeting-dec-15-2026",
-      "day": "2026-12-14"
-    },
-    {
-      "text": "DPH Confirms Three New Measles Cases",
-      "meta": "Georgia DPH · Nov 10",
-      "url": "https://dph.georgia.gov/press-releases/2026-11-10/dph-confirms-three-new-measles-cases",
-      "day": "2026-11-10"
     }
   ]
 }
