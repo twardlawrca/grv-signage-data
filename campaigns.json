@@ -4695,6 +4695,62 @@
           }
         }
       ]
+    },
+    {
+      "id": "cmp-grv-christmas-countdown-2026",
+      "name": "Christmas Countdown (North Pole scene)",
+      "category": "seasonal",
+      "priority": "normal",
+      "status": "active",
+      "enabled": true,
+      "schedule": {
+        "startsOn": "2026-12-16",
+        "endsOn": "2026-12-25"
+      },
+      "rotation": {
+        "slideSec": 20,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-christmas-countdown-scene",
+          "type": "scene",
+          "title": "Christmas countdown",
+          "durationSec": 20,
+          "props": {
+            "src": "GRVTV-Assets/scenes/christmas-countdown/index.html",
+            "eyebrow": "The season at Greenville",
+            "headline": "Counting down to *Christmas* at Greenville",
+            "subline": "Warm Wishes from Recovery Centers of America — Recovery that’s Proven, Compassionate, and Accessible",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
     }
   ]
 }
