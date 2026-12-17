@@ -1,163 +1,340 @@
 {
-  "schema": 1,
-  "caption": "Illustrative footage.",
-  "films": [
-    {
-      "id": "scrambled-eggs",
-      "file": "scrambled-eggs-v1-1080x1920.mp4",
-      "poster": "scrambled-eggs-v1-poster.jpg",
-      "seconds": 15.5,
-      "meals": [
-        "breakfast"
-      ],
-      "requires": [
-        "egg scrambled"
-      ],
-      "shows": "Eggs whisked in a bowl, scrambled in a pan, folded until creamy. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "bacon-strips",
-      "file": "bacon-strips-v1-1080x1920.mp4",
-      "poster": "bacon-strips-v1-poster.jpg",
-      "seconds": 15.2,
-      "meals": [
-        "breakfast"
-      ],
-      "requires": [
-        "bacon strips"
-      ],
-      "shows": "Bacon strips laid in a pan, frying, a sizzling close-up. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "pancakes",
-      "file": "pancakes-v1-1080x1920.mp4",
-      "poster": "pancakes-v1-poster.jpg",
-      "seconds": 16.2,
-      "meals": [
-        "breakfast"
-      ],
-      "requires": [
-        "pancake"
-      ],
-      "shows": "Batter ladled onto a griddle, a pancake flipped, pancakes on a plate. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "waffles",
-      "file": "waffles-v1-1080x1920.mp4",
-      "poster": "waffles-v1-poster.jpg",
-      "seconds": 15.5,
-      "meals": [
-        "breakfast"
-      ],
-      "requires": [
-        [
-          "belgian waffle",
-          "baked waffle"
-        ]
-      ],
-      "shows": "Dough placed on a Belgian-style waffle iron by a gloved hand, golden waffles lifted out. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "french-fries",
-      "file": "french-fries-v2-1080x1920.mp4",
-      "poster": "french-fries-v2-poster.jpg",
-      "seconds": 10.4,
-      "meals": [
-        "lunch"
-      ],
-      "requires": [
-        "french fried potatoes"
-      ],
-      "shows": "A basket of fries going into the fryer. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "fried-rice",
-      "file": "fried-rice-v1-1080x1920.mp4",
-      "poster": "fried-rice-v1-poster.jpg",
-      "seconds": 15.6,
-      "meals": [
-        "dinner"
-      ],
-      "requires": [
-        "fried rice"
-      ],
-      "shows": "Fried rice tossed over the flame and stirred in a skillet. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "garden-blend",
-      "file": "garden-blend-v1-1080x1920.mp4",
-      "poster": "garden-blend-v1-poster.jpg",
-      "seconds": 15.1,
-      "meals": [
-        "dinner"
-      ],
-      "requires": [
-        "fresh garden blend vegetables"
-      ],
-      "shows": "Mixed vegetables poured into a hot pan and sauteed (broccoli, red pepper, onion, squash). Shown for Dietary's Garden Blend; the mix is illustrative. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "mac-and-cheese",
-      "file": "mac-and-cheese-v1-1080x1920.mp4",
-      "poster": "mac-and-cheese-v1-poster.jpg",
-      "seconds": 16.0,
-      "meals": [
-        "lunch",
-        "dinner"
-      ],
-      "requires": [
-        "macaroni & cheese"
-      ],
-      "shows": "Elbow macaroni in cheese sauce lifted from a skillet with a spoon. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "kitchen-butter-sizzle",
-      "kind": "generic",
-      "file": "kitchen-butter-sizzle-v2-1080x1920.mp4",
-      "poster": "kitchen-butter-sizzle-v2-poster.jpg",
-      "seconds": 11.97,
-      "shows": "A close-up of a stick of butter melting and foaming in a hot pan. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "kitchen-dough-bowl",
-      "kind": "generic",
-      "file": "kitchen-dough-bowl-v2-1080x1920.mp4",
-      "poster": "kitchen-dough-bowl-v2-poster.jpg",
-      "seconds": 15.17,
-      "shows": "Hands working dough in a steel mixing bowl, then dough balls pressed into a baking tin. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "kitchen-dough-roll",
-      "kind": "generic",
-      "file": "kitchen-dough-roll-v2-1080x1920.mp4",
-      "poster": "kitchen-dough-roll-v2-poster.jpg",
-      "seconds": 14.53,
-      "shows": "Hands rolling out dough with a rolling pin on a white counter, then a rolling pin pressing folded dough layers on a wooden board with a light dusting of flour. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "kitchen-gas-flame",
-      "kind": "generic",
-      "file": "kitchen-gas-flame-v2-1080x1920.mp4",
-      "poster": "kitchen-gas-flame-v2-poster.jpg",
-      "seconds": 14.7,
-      "shows": "A steamer pot over a blue gas flame, then a cast-iron teapot on a gas ring. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "kitchen-oven-loaf",
-      "kind": "generic",
-      "file": "kitchen-oven-loaf-v2-1080x1920.mp4",
-      "poster": "kitchen-oven-loaf-v2-poster.jpg",
-      "seconds": 13.23,
-      "shows": "A tin of risen dough handled with an oven mitt at the oven door, then a golden baked loaf in the oven with a checked towel drawing it out. Licensed stock footage (Pexels License), not RCA's kitchen."
-    },
-    {
-      "id": "kitchen-pepper-steam",
-      "kind": "generic",
-      "file": "kitchen-pepper-steam-v2-1080x1920.mp4",
-      "poster": "kitchen-pepper-steam-v2-poster.jpg",
-      "seconds": 12.47,
-      "shows": "A hand grinding a pepper mill over a steaming pot; no food is touched. Licensed stock footage (Pexels License), not RCA's kitchen."
-    }
-  ],
-  "base": "https://rca-grv-demo.netlify.app/menu-moments/"
+ "schema": 1,
+ "caption": "Illustrative footage.",
+ "films": [
+  {
+   "id": "scrambled-eggs",
+   "file": "scrambled-eggs-v1-1080x1920.mp4",
+   "poster": "scrambled-eggs-v1-poster.jpg",
+   "seconds": 15.5,
+   "meals": [
+    "breakfast"
+   ],
+   "requires": [
+    "egg scrambled"
+   ],
+   "shows": "Eggs whisked in a bowl, scrambled in a pan, folded until creamy. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "bacon-strips",
+   "file": "bacon-strips-v1-1080x1920.mp4",
+   "poster": "bacon-strips-v1-poster.jpg",
+   "seconds": 15.2,
+   "meals": [
+    "breakfast"
+   ],
+   "requires": [
+    "bacon strips"
+   ],
+   "shows": "Bacon strips laid in a pan, frying, a sizzling close-up. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "pancakes",
+   "file": "pancakes-v1-1080x1920.mp4",
+   "poster": "pancakes-v1-poster.jpg",
+   "seconds": 16.2,
+   "meals": [
+    "breakfast"
+   ],
+   "requires": [
+    "pancake"
+   ],
+   "shows": "Batter ladled onto a griddle, a pancake flipped, pancakes on a plate. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "waffles",
+   "file": "waffles-v1-1080x1920.mp4",
+   "poster": "waffles-v1-poster.jpg",
+   "seconds": 15.5,
+   "meals": [
+    "breakfast"
+   ],
+   "requires": [
+    [
+     "belgian waffle",
+     "baked waffle"
+    ]
+   ],
+   "shows": "Dough placed on a Belgian-style waffle iron by a gloved hand, golden waffles lifted out. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "french-fries",
+   "file": "french-fries-v2-1080x1920.mp4",
+   "poster": "french-fries-v2-poster.jpg",
+   "seconds": 10.4,
+   "meals": [
+    "lunch"
+   ],
+   "requires": [
+    "french fried potatoes"
+   ],
+   "shows": "A basket of fries going into the fryer. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "fried-rice",
+   "file": "fried-rice-v1-1080x1920.mp4",
+   "poster": "fried-rice-v1-poster.jpg",
+   "seconds": 15.6,
+   "meals": [
+    "dinner"
+   ],
+   "requires": [
+    "fried rice"
+   ],
+   "shows": "Fried rice tossed over the flame and stirred in a skillet. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "garden-blend",
+   "file": "garden-blend-v1-1080x1920.mp4",
+   "poster": "garden-blend-v1-poster.jpg",
+   "seconds": 15.1,
+   "meals": [
+    "dinner"
+   ],
+   "requires": [
+    "fresh garden blend vegetables"
+   ],
+   "shows": "Mixed vegetables poured into a hot pan and sauteed (broccoli, red pepper, onion, squash). Shown for Dietary's Garden Blend; the mix is illustrative. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "mac-and-cheese",
+   "file": "mac-and-cheese-v1-1080x1920.mp4",
+   "poster": "mac-and-cheese-v1-poster.jpg",
+   "seconds": 16.0,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "requires": [
+    "macaroni & cheese"
+   ],
+   "shows": "Elbow macaroni in cheese sauce lifted from a skillet with a spoon. Licensed stock footage (Pexels License), not RCA's kitchen."
+  },
+  {
+   "id": "kitchen-butter-sizzle",
+   "kind": "generic",
+   "file": "kitchen-butter-sizzle-v2-1080x1920.mp4",
+   "poster": "kitchen-butter-sizzle-v2-poster.jpg",
+   "seconds": 11.97,
+   "shows": "A close-up of a stick of butter melting and foaming in a hot pan. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "A-heat",
+   "subject": "butter melting and foaming in a hot pan",
+   "visualTone": "warm",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+  },
+  {
+   "id": "kitchen-dough-bowl",
+   "kind": "generic",
+   "file": "kitchen-dough-bowl-v2-1080x1920.mp4",
+   "poster": "kitchen-dough-bowl-v2-poster.jpg",
+   "seconds": 15.17,
+   "shows": "Hands working dough in a steel mixing bowl, then dough balls pressed into a baking tin. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "B-baking",
+   "subject": "hands working dough in a steel bowl, dough balls into a tin",
+   "visualTone": "warm",
+   "motionLevel": "moderate",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+  },
+  {
+   "id": "kitchen-dough-roll",
+   "kind": "generic",
+   "file": "kitchen-dough-roll-v2-1080x1920.mp4",
+   "poster": "kitchen-dough-roll-v2-poster.jpg",
+   "seconds": 14.53,
+   "shows": "Hands rolling out dough with a rolling pin on a white counter, then a rolling pin pressing folded dough layers on a wooden board with a light dusting of flour. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "D-craftsmanship",
+   "subject": "a rolling pin over pastry dough",
+   "visualTone": "warm",
+   "motionLevel": "moderate",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+  },
+  {
+   "id": "kitchen-gas-flame",
+   "kind": "generic",
+   "file": "kitchen-gas-flame-v2-1080x1920.mp4",
+   "poster": "kitchen-gas-flame-v2-poster.jpg",
+   "seconds": 14.7,
+   "shows": "A steamer pot over a blue gas flame, then a cast-iron teapot on a gas ring. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "A-heat",
+   "subject": "a blue gas flame under a covered pot, a teapot on a gas ring",
+   "visualTone": "cool",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+  },
+  {
+   "id": "kitchen-oven-loaf",
+   "kind": "generic",
+   "file": "kitchen-oven-loaf-v2-1080x1920.mp4",
+   "poster": "kitchen-oven-loaf-v2-poster.jpg",
+   "seconds": 13.23,
+   "shows": "A tin of risen dough handled with an oven mitt at the oven door, then a golden baked loaf in the oven with a checked towel drawing it out. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "B-baking",
+   "subject": "dough into the oven, a golden loaf lifted out",
+   "visualTone": "warm",
+   "motionLevel": "moderate",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+  },
+  {
+   "id": "kitchen-pepper-steam",
+   "kind": "generic",
+   "file": "kitchen-pepper-steam-v2-1080x1920.mp4",
+   "poster": "kitchen-pepper-steam-v2-poster.jpg",
+   "seconds": 12.47,
+   "shows": "A hand grinding a pepper mill over a steaming pot; no food is touched. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "F-finishing",
+   "subject": "a pepper mill over a steaming pot",
+   "visualTone": "dark-warm",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+  },
+  {
+   "id": "kitchen-dough-sheet",
+   "kind": "generic",
+   "file": "kitchen-dough-sheet-v1-1080x1920.mp4",
+   "poster": "kitchen-dough-sheet-v1-poster.jpg",
+   "seconds": 15.6,
+   "shows": "Hands rolling a thin sheet of dough around a long wooden rolling pin on a marble counter, then spreading it flat again. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "D-craftsmanship",
+   "subject": "a long rolling pin rolling a thin dough sheet on marble",
+   "visualTone": "warm",
+   "motionLevel": "moderate",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-dough-gloves",
+   "kind": "generic",
+   "file": "kitchen-dough-gloves-v1-1080x1920.mp4",
+   "poster": "kitchen-dough-gloves-v1-poster.jpg",
+   "seconds": 14.6,
+   "shows": "Black-gloved hands kneading and rounding a ball of dough over a steel bench. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "B-baking",
+   "subject": "black-gloved hands kneading a dough ball over a steel bench",
+   "visualTone": "warm",
+   "motionLevel": "moderate",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-tea-steep",
+   "kind": "generic",
+   "file": "kitchen-tea-steep-v1-1080x1920.mp4",
+   "poster": "kitchen-tea-steep-v1-poster.jpg",
+   "seconds": 15.8,
+   "shows": "A mesh tea infuser dipped into a speckled cup of tea, then a tea bag lifted and dripping over a clay cup. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "E-beverages",
+   "subject": "a tea infuser and a tea bag steeping in cups",
+   "visualTone": "warm",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-parsley",
+   "kind": "generic",
+   "file": "kitchen-parsley-v1-1080x1920.mp4",
+   "poster": "kitchen-parsley-v1-poster.jpg",
+   "seconds": 14.5,
+   "shows": "A close-up of fresh curly parsley that drifts back to red cabbage, orange squash and leeks. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "C-fresh-ingredients",
+   "subject": "fresh parsley with cabbage, squash and leeks",
+   "visualTone": "cool",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-dough-fold",
+   "kind": "generic",
+   "file": "kitchen-dough-fold-v1-1080x1920.mp4",
+   "poster": "kitchen-dough-fold-v1-poster.jpg",
+   "seconds": 13.9,
+   "shows": "Hands folding a smooth sheet of pastry dough into layers on a wooden board. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "B-baking",
+   "subject": "folding a sheet of pastry dough on a wooden board",
+   "visualTone": "warm",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-dough-round",
+   "kind": "generic",
+   "file": "kitchen-dough-round-v1-1080x1920.mp4",
+   "poster": "kitchen-dough-round-v1-poster.jpg",
+   "seconds": 15.6,
+   "shows": "Hands shaping a smooth ball of dough, then a rolling pin flattening a round of dough on a wooden board behind a row of whole eggs. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "B-baking",
+   "subject": "a dough ball shaped by hand, then a round rolled out beside a row of eggs",
+   "visualTone": "warm",
+   "motionLevel": "moderate",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-moka-pot",
+   "kind": "generic",
+   "file": "kitchen-moka-pot-v1-1080x1920.mp4",
+   "poster": "kitchen-moka-pot-v1-poster.jpg",
+   "seconds": 15.4,
+   "shows": "Hands settling ground coffee into the basket of a stovetop coffee pot, then screwing the pot together on a light wooden table. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "E-beverages",
+   "subject": "ground coffee into a stovetop coffee pot, the pot assembled",
+   "visualTone": "warm",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-fresh-basket",
+   "kind": "generic",
+   "file": "kitchen-fresh-basket-v1-1080x1920.mp4",
+   "poster": "kitchen-fresh-basket-v1-poster.jpg",
+   "seconds": 15.5,
+   "shows": "A slow track along broccoli, an avocado and a glass jar of oats in a wire basket. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "C-fresh-ingredients",
+   "subject": "broccoli, an avocado and a jar of oats in a wire basket",
+   "visualTone": "cool",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download file (the source page lists a 2160-wide original that was not downloaded); no 4K master exists"
+  },
+  {
+   "id": "kitchen-fresh-produce",
+   "kind": "generic",
+   "file": "kitchen-fresh-produce-v1-1080x1920.mp4",
+   "poster": "kitchen-fresh-produce-v1-poster.jpg",
+   "seconds": 13.3,
+   "shows": "A slow track over cherry tomatoes, garlic, spring onions, a red pepper and a cut lemon on a slate plate. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "C-fresh-ingredients",
+   "subject": "cherry tomatoes, garlic, spring onions, a red pepper and a cut lemon on a slate plate",
+   "visualTone": "warm",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 from a native 1080x1920 Pexels file (50 fps resampled to 30 fps); no 4K master exists"
+  }
+ ],
+ "base": "https://rca-grv-demo.netlify.app/menu-moments/"
 }
