@@ -1,19 +1,19 @@
 {
   "source": "SC DPH · Georgia DPH · SAMHSA · CDC · U.S. and state government works",
   "license": "https://www.usa.gov/government-copyright",
-  "updated_at": "2026-12-18T22:12:15Z",
+  "updated_at": "2026-12-19T05:28:21Z",
   "items": [
+    {
+      "text": "Cervical and Mammogram Screenings, North Charleston - Monday, Sept. 20, 2027",
+      "meta": "SC DPH · Dec 18",
+      "url": "https://dph.sc.gov/events/cervical-and-mammogram-screenings-north-charleston-monday-sept-20-2027",
+      "day": "2026-12-18"
+    },
     {
       "text": "CDC Announces Expansion Updates to Traveler-based Genomic Surveillance Program",
       "meta": "CDC · Dec 18",
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767201",
       "day": "2026-12-18"
-    },
-    {
-      "text": "Rabid Raccoon Confirmed in Charleston County; One Pet Exposed",
-      "meta": "SC DPH · Dec 17",
-      "url": "https://dph.sc.gov/news/rabid-raccoon-confirmed-charleston-county-one-pet-exposed-3",
-      "day": "2026-12-17"
     },
     {
       "text": "DPH News Release - Increasing Flu Activity in Georgia",
@@ -22,10 +22,10 @@
       "day": "2026-12-15"
     },
     {
-      "text": "Rabid Skunk Confirmed in Lancaster County; Two Pets Exposed",
-      "meta": "SC DPH · Dec 14",
-      "url": "https://dph.sc.gov/news/rabid-skunk-confirmed-lancaster-county-two-pets-exposed",
-      "day": "2026-12-14"
+      "text": "Cervical and Mammogram Screenings, Walterboro - Tuesday, Sept. 28, 2027",
+      "meta": "SC DPH · Dec 18",
+      "url": "https://dph.sc.gov/events/cervical-and-mammogram-screenings-walterboro-tuesday-sept-28-2027",
+      "day": "2026-12-18"
     },
     {
       "text": "NOPR Chapter 511-9-2 “Emergency Medical Services”",
