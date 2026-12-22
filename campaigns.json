@@ -158,7 +158,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-08",
-        "endsOn": "2027-02-28"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 16,
