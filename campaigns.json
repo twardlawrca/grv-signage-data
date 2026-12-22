@@ -5312,6 +5312,80 @@
           }
         }
       ]
+    },
+    {
+      "id": "cmp-grv-christmas-countdown-2026-boards",
+      "name": "Christmas Countdown (North Pole scene) - Family Rooms, cafeteria, nursing",
+      "category": "seasonal",
+      "priority": "normal",
+      "status": "active",
+      "enabled": true,
+      "schedule": {
+        "startsOn": "2026-12-22",
+        "endsOn": "2026-12-25"
+      },
+      "rotation": {
+        "slideSec": 20,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-family",
+            "p-outpatient",
+            "p-cafeteria",
+            "p-nursing"
+          ]
+        },
+        "deviceIds": [
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTVOPLOBBY",
+          "GRVTV-ACAFE",
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-christmas-countdown-scene-boards",
+          "type": "scene",
+          "title": "Christmas countdown",
+          "durationSec": 20,
+          "props": {
+            "src": "GRVTV-Assets/scenes/christmas-countdown/index.html",
+            "eyebrow": "The season at Greenville",
+            "headline": "Counting down to *Christmas* at Greenville",
+            "subline": "Warm Wishes from Recovery Centers of America — Recovery that’s Proven, Compassionate, and Accessible",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
     }
   ]
 }
