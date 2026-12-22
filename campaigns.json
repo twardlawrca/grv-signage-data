@@ -5108,7 +5108,7 @@
           "id": "cnt-grv-help-lobby",
           "type": "scene",
           "title": "We’ll help you find your way",
-          "durationSec": 31,
+          "durationSec": 51,
           "props": {
             "src": "GRVTV-Assets/scenes/welcome-greenville/index.html",
             "params": {
@@ -5168,7 +5168,7 @@
           "id": "cnt-grv-help-family",
           "type": "scene",
           "title": "We’ll help you find your way",
-          "durationSec": 31,
+          "durationSec": 51,
           "props": {
             "src": "GRVTV-Assets/scenes/welcome-greenville/index.html",
             "params": {
@@ -5227,7 +5227,7 @@
           "id": "cnt-grv-help-cafeteria",
           "type": "scene",
           "title": "Start with any staff member",
-          "durationSec": 33,
+          "durationSec": 43,
           "props": {
             "src": "GRVTV-Assets/scenes/welcome-greenville/index.html",
             "params": {
@@ -5297,7 +5297,7 @@
           "id": "cnt-grv-help-nursing",
           "type": "scene",
           "title": "Teams here for you",
-          "durationSec": 17,
+          "durationSec": 47,
           "props": {
             "src": "GRVTV-Assets/scenes/welcome-greenville/index.html",
             "params": {
