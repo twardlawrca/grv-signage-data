@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:22:02Z",
+  "generatedAt": "2026-12-22T13:38:09Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -158,7 +158,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-08",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-02-28"
       },
       "rotation": {
         "slideSec": 16,
@@ -489,7 +489,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-08",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-12-31"
       },
       "rotation": {
         "slideSec": 16,
@@ -815,7 +815,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-05",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 18,
@@ -878,8 +878,8 @@
               },
               {
                 "icon": "award",
-                "title": "Recognized by Newsweek",
-                "text": "Among America's Best Addiction Treatment Centers"
+                "title": "Part of RCA’s nationally recognized network",
+                "text": "Treatment centers across the country"
               },
               {
                 "icon": "route",
@@ -1109,7 +1109,7 @@
               {
                 "icon": "key",
                 "title": "Sober Living",
-                "text": "For those who complete residential treatment"
+                "text": "Ask your care team about eligibility and outpatient participation"
               }
             ]
           }
@@ -2229,7 +2229,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-22",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-12-31"
       },
       "rotation": {
         "slideSec": 16,
@@ -2284,7 +2284,7 @@
           "props": {
             "eyebrow": "Every group matters",
             "headline": "Why *group* attendance matters",
-            "subline": "Group treatment is the standard of care for substance use disorder and one of the most powerful tools we have to help patients heal, grow, and prepare for life after treatment.",
+            "subline": "Groups are a big part of your care here. They are a place to heal, grow, and prepare for life after treatment.",
             "theme": "navy",
             "accent": "gold",
             "align": "left"
@@ -2293,12 +2293,12 @@
         {
           "id": "cnt-groups-reasons",
           "type": "list",
-          "title": "Four reasons to show up",
+          "title": "What group can offer you",
           "durationSec": 18,
           "props": {
             "eyebrow": "Every group matters",
-            "headline": "Four reasons to *show* *up*",
-            "subline": "What groups give a patient, session after session.",
+            "headline": "What *group* can offer you",
+            "subline": "A place to connect, practice, and find support.",
             "style": "cards",
             "columns": 2,
             "photoAsset": {
@@ -2315,51 +2315,51 @@
               {
                 "icon": "users",
                 "title": "Connection over isolation",
-                "text": "Addiction thrives in isolation. Groups are a safe space to connect, share experiences, and feel understood."
+                "text": "Groups are a safe space to connect, share experiences, and feel understood."
               },
               {
                 "icon": "check",
-                "title": "Accountability in action",
-                "text": "Showing up demonstrates a commitment to recovery and builds trust and reliability within the community."
+                "title": "Accountability together",
+                "text": "Supporting one another helps build trust within the community."
               },
               {
                 "icon": "lightbulb",
                 "title": "Skills and confidence",
-                "text": "Practice coping skills, gain feedback, and build confidence for life outside our walls."
+                "text": "Practice coping skills, get feedback, and build confidence for life outside our walls."
               },
               {
                 "icon": "calendar",
                 "title": "Healthy structure",
-                "text": "A group schedule brings the stability, routine, and healthy structure that early recovery needs."
+                "text": "A group schedule can bring stability and routine to your days."
               }
             ]
           }
         },
         {
-          "id": "cnt-groups-close",
+          "id": "cnt-groups-practice",
           "type": "message",
-          "title": "Stronger, more confident, better prepared",
+          "title": "Practice for life after treatment",
           "durationSec": 14,
           "props": {
             "eyebrow": "Every group matters",
-            "headline": "Stronger, more confident, better *prepared*",
-            "subline": "When patients engage fully in groups, they leave treatment stronger, more confident, and better prepared to succeed in recovery.",
+            "headline": "Practice for life *after* treatment",
+            "subline": "Groups are a place to try new skills. Your consistency and effort matter, not just attendance.",
             "theme": "navy",
             "accent": "gold",
             "align": "left"
           }
         },
         {
-          "id": "cnt-groups-team",
+          "id": "cnt-groups-hard-day",
           "type": "message",
-          "title": "Your role as a team",
-          "durationSec": 16,
+          "title": "Having a hard day?",
+          "durationSec": 14,
           "props": {
-            "eyebrow": "Your role as a team",
-            "headline": "Your energy sets the *tone*",
-            "subline": "In every interaction, encourage patients to show up, even on hard days. Remind them that groups are practice for life after treatment, and celebrate their consistency and effort, not just attendance.",
+            "eyebrow": "Every group matters",
+            "headline": "Having a *hard* day?",
+            "subline": "Talk with your care team about what would help you participate.",
             "theme": "navy",
-            "accent": "purple",
+            "accent": "gold",
             "align": "left"
           }
         }
@@ -2506,7 +2506,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-22",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 18,
@@ -2626,32 +2626,13 @@
           "unitKinds": [],
           "profileIds": [
             "p-lobby",
-            "p-nursing",
-            "p-cafeteria",
-            "p-family",
-            "p-outpatient",
-            "p-workflex"
+            "p-family"
           ]
         },
         "deviceIds": [
           "GRVTV-LOBBY",
-          "GRVTVA123",
           "GRVTVFAMRM01",
-          "GRVTVFAMRM02",
-          "GRVTV-ACAFE",
-          "GRVTVA229L",
-          "GRVTVA229R",
-          "GRVTVOPLOBBY",
-          "GRVTVA325L",
-          "GRVTVA325R",
-          "GRVTVB315L",
-          "GRVTVB315R",
-          "GRVTVB415L",
-          "GRVTVB415R",
-          "GRVTVB515L",
-          "GRVTVB515R",
-          "GRVTVB615L",
-          "GRVTVB615R"
+          "GRVTVFAMRM02"
         ],
         "facilityCodes": [
           "GRV"
@@ -2678,9 +2659,81 @@
             "eyebrow": "The DAISY Award for Extraordinary Nurses",
             "headline": "Want to say *thank you* to your RCA nurse?",
             "subline": "Share your story of compassionate and skillful nursing care. Scan the code with your phone, or type the address, to reach the nomination form.",
-            "caption": "RecoveryCentersOfAmerica.com/Daisy",
+            "caption": "RecoveryCentersOfAmerica.com/daisy-award",
             "theme": "navy",
             "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-daisy-award-no-qr",
+      "name": "DAISY Award · thank your RCA nurse (patient areas, no QR)",
+      "category": "employee",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-09-22",
+        "endsOn": "2026-12-31"
+      },
+      "rotation": {
+        "slideSec": 18,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-nursing",
+            "p-cafeteria",
+            "p-outpatient",
+            "p-workflex"
+          ]
+        },
+        "deviceIds": [
+          "GRVTVA123",
+          "GRVTV-ACAFE",
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVOPLOBBY",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-daisy-nominate-no-qr",
+          "type": "message",
+          "title": "Want to say thank you to your RCA nurse?",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "The DAISY Award for Extraordinary Nurses",
+            "headline": "Want to say *thank* *you* to your RCA nurse?",
+            "subline": "Share your story of compassionate and skillful nursing care at RecoveryCentersOfAmerica.com/daisy-award.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
           }
         }
       ]
@@ -3618,7 +3671,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-12-08",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 12,
@@ -3690,11 +3743,11 @@
         {
           "id": "cnt-why-family-heal",
           "type": "list",
-          "title": "Family Support Helps Everyone Heal",
+          "title": "Family Support Can Help Everyone Heal",
           "durationSec": 16,
           "props": {
             "eyebrow": "Family Support",
-            "headline": "Family Support Helps Everyone *Heal*.",
+            "headline": "Family Support Can Help Everyone *Heal*.",
             "subline": "Family education and support can help loved ones:",
             "style": "bullets",
             "columns": 1,
@@ -3732,7 +3785,7 @@
             },
             "eyebrow": "Family Support",
             "headline": "You Don’t Have to Navigate This *Alone*.",
-            "subline": "RCA offers family education, coaching, webinars, and support groups to help loved ones feel more informed and supported throughout the recovery process.\nCall 833-30-RECOVERY",
+            "subline": "RCA offers family education, coaching, webinars, and support groups to help loved ones feel more informed and supported throughout the recovery process.\nCall 1-800-RECOVERY",
             "caption": "recoverycentersofamerica.com/family-events",
             "theme": "navy",
             "accent": "gold"
@@ -3913,7 +3966,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-11-30",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 12,
@@ -4026,7 +4079,7 @@
             },
             "eyebrow": "Family Support",
             "headline": "Your Loved One Deserves Support. *So* *Do* *You.*              ",
-            "subline": "You don’t have to navigate your loved one’s recovery alone. From understanding addiction to rebuilding relationships and planning for the future, we’re here to support your family every step of the way.\nCall 833-30-RECOVERY",
+            "subline": "You don’t have to navigate your loved one’s recovery alone. From understanding addiction to rebuilding relationships and planning for the future, we’re here to support your family every step of the way.\nCall 1-800-RECOVERY",
             "caption": "recoverycentersofamerica.com/family-services",
             "theme": "navy",
             "accent": "gold"
