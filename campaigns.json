@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:38:09Z",
+  "generatedAt": "2026-12-22T13:59:43Z",
   "schemaVersion": 1,
   "campaigns": [
     {
@@ -1816,7 +1816,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-25",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 15,
@@ -1871,8 +1871,8 @@
           "props": {
             "asset": {
               "id": "ast-grv-leadership-team-2026",
-              "file": "grv-leadership-team-2026.jpg",
-              "sha256": "3285853442d36787b60ae37071c446df7004ce10927b722112f2ef7c7602c8c8",
+              "file": "grv-leadership-team-2026-v2.jpg",
+              "sha256": "f46c39c19ad66ce88e35b4f20efac522fc11d054bc25b6e789ab8d0b7dea6621",
               "width": 1920,
               "height": 891
             },
@@ -2284,7 +2284,7 @@
           "props": {
             "eyebrow": "Every group matters",
             "headline": "Why *group* attendance matters",
-            "subline": "Groups are a big part of your care here. They are a place to heal, grow, and prepare for life after treatment.",
+            "subline": "Groups are here to help you heal, grow, and prepare for life after treatment.",
             "theme": "navy",
             "accent": "gold",
             "align": "left"
@@ -2293,12 +2293,12 @@
         {
           "id": "cnt-groups-reasons",
           "type": "list",
-          "title": "What group can offer you",
+          "title": "Four reasons to show up",
           "durationSec": 18,
           "props": {
             "eyebrow": "Every group matters",
-            "headline": "What *group* can offer you",
-            "subline": "A place to connect, practice, and find support.",
+            "headline": "Four reasons to *show* *up*",
+            "subline": "",
             "style": "cards",
             "columns": 2,
             "photoAsset": {
@@ -2315,22 +2315,22 @@
               {
                 "icon": "users",
                 "title": "Connection over isolation",
-                "text": "Groups are a safe space to connect, share experiences, and feel understood."
+                "text": "Groups provide a safe space to connect, share experiences, and feel understood."
               },
               {
                 "icon": "check",
-                "title": "Accountability together",
-                "text": "Supporting one another helps build trust within the community."
+                "title": "Accountability in action",
+                "text": "Hold yourself accountable while building trust and reliability within the community."
               },
               {
                 "icon": "lightbulb",
                 "title": "Skills and confidence",
-                "text": "Practice coping skills, get feedback, and build confidence for life outside our walls."
+                "text": "Practice coping skills, gain feedback, and build confidence in applying what you learn."
               },
               {
                 "icon": "calendar",
                 "title": "Healthy structure",
-                "text": "A group schedule can bring stability and routine to your days."
+                "text": "Our group schedule provides stability, routine, and healthy structure."
               }
             ]
           }
@@ -2343,7 +2343,7 @@
           "props": {
             "eyebrow": "Every group matters",
             "headline": "Practice for life *after* treatment",
-            "subline": "Groups are a place to try new skills. Your consistency and effort matter, not just attendance.",
+            "subline": "We celebrate your consistency and effort, not just attendance.",
             "theme": "navy",
             "accent": "gold",
             "align": "left"
@@ -2373,7 +2373,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-22",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-12-31"
       },
       "rotation": {
         "slideSec": 14,
@@ -2428,7 +2428,7 @@
           "props": {
             "eyebrow": "To our patients, employees, and visitors",
             "headline": "Help us maintain a *safe* healing environment",
-            "subline": "We are committed to protecting everyone in this facility: patients, families, and staff. Violent or aggressive behavior is not allowed.",
+            "subline": "We are committed to protecting everyone in this facility—patients, families, and staff. Violent or aggressive behavior is not allowed.",
             "theme": "navy",
             "accent": "gold",
             "align": "left"
@@ -2442,7 +2442,7 @@
           "props": {
             "eyebrow": "Safety first",
             "headline": "Prohibited *behaviors*",
-            "subline": "To ensure a safe care environment, the following are prohibited:",
+            "subline": "To ensure a safe care environment, the following behaviors are prohibited:",
             "style": "bullets",
             "columns": 2,
             "photoAssetId": "",
@@ -2451,12 +2451,12 @@
             "items": [
               {
                 "icon": "shield",
-                "title": "Threats, verbal or written",
+                "title": "Threats (verbal or written)",
                 "text": ""
               },
               {
                 "icon": "shield",
-                "title": "Aggressive or abusive behavior",
+                "title": "Aggressive or abusive behaviors",
                 "text": ""
               },
               {
@@ -2471,12 +2471,12 @@
               },
               {
                 "icon": "shield",
-                "title": "Illegal drugs or alcohol",
+                "title": "No illegal drugs or alcohol",
                 "text": ""
               },
               {
                 "icon": "shield",
-                "title": "Weapons",
+                "title": "No weapons",
                 "text": ""
               }
             ]
@@ -2489,8 +2489,8 @@
           "durationSec": 14,
           "props": {
             "eyebrow": "Zero-tolerance policy",
-            "headline": "If you feel unsafe at any time, notify a staff member *immediately*",
-            "subline": "We have zero tolerance for violence or aggression; unacceptable behavior may lead to escalation to leadership. Thank you for treating our team and other patients with respect.",
+            "headline": "If you feel unsafe at any time, please notify a staff member *immediately*",
+            "subline": "We have zero-tolerance for violence or aggression. Unacceptable behavior may lead to escalation to leadership. Thank you for treating our team and other patients with respect.",
             "theme": "navy",
             "accent": "gold",
             "align": "left"
@@ -2608,7 +2608,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-22",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 18,
@@ -2674,7 +2674,7 @@
       "status": "active",
       "schedule": {
         "startsOn": "2026-09-22",
-        "endsOn": "2026-12-31"
+        "endsOn": "2027-06-30"
       },
       "rotation": {
         "slideSec": 18,
@@ -2725,12 +2725,12 @@
         {
           "id": "cnt-daisy-nominate-no-qr",
           "type": "message",
-          "title": "Want to say thank you to your RCA nurse?",
+          "title": "Want to thank your nurse?",
           "durationSec": 16,
           "props": {
             "eyebrow": "The DAISY Award for Extraordinary Nurses",
-            "headline": "Want to say *thank* *you* to your RCA nurse?",
-            "subline": "Share your story of compassionate and skillful nursing care at RecoveryCentersOfAmerica.com/daisy-award.",
+            "headline": "Want to thank your *nurse*?",
+            "subline": "Ask a staff member how to submit a DAISY nomination.",
             "theme": "navy",
             "accent": "gold",
             "align": "left"
@@ -3785,7 +3785,7 @@
             },
             "eyebrow": "Family Support",
             "headline": "You Don’t Have to Navigate This *Alone*.",
-            "subline": "RCA offers family education, coaching, webinars, and support groups to help loved ones feel more informed and supported throughout the recovery process.\nCall 1-800-RECOVERY",
+            "subline": "RCA offers family education, coaching, webinars, and support groups to help loved ones feel more informed and supported throughout the recovery process.\nCall 833-30-RECOVERY",
             "caption": "recoverycentersofamerica.com/family-events",
             "theme": "navy",
             "accent": "gold"
@@ -4079,7 +4079,7 @@
             },
             "eyebrow": "Family Support",
             "headline": "Your Loved One Deserves Support. *So* *Do* *You.*              ",
-            "subline": "You don’t have to navigate your loved one’s recovery alone. From understanding addiction to rebuilding relationships and planning for the future, we’re here to support your family every step of the way.\nCall 1-800-RECOVERY",
+            "subline": "You don’t have to navigate your loved one’s recovery alone. From understanding addiction to rebuilding relationships and planning for the future, we’re here to support your family every step of the way.\nCall 833-30-RECOVERY",
             "caption": "recoverycentersofamerica.com/family-services",
             "theme": "navy",
             "accent": "gold"
