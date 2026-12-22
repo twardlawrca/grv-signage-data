@@ -5386,6 +5386,211 @@
           }
         }
       ]
+    },
+    {
+      "id": "cmp-grv-newyear-2027-welcome",
+      "name": "New Year 2027: Lobby and Family Rooms",
+      "category": "seasonal",
+      "priority": "normal",
+      "status": "active",
+      "enabled": true,
+      "schedule": {
+        "startsOn": "2026-12-31",
+        "endsOn": "2027-01-03",
+        "everyMin": 30,
+        "dailyFrom": "07:20",
+        "dailyTo": "21:50"
+      },
+      "rotation": {
+        "slideSec": 16,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-grv-newyear-2027-welcome",
+          "type": "scene",
+          "title": "A New Year. A Place to Begin.",
+          "durationSec": 23,
+          "props": {
+            "src": "GRVTV-Assets/scenes/new-year-2027/index.html",
+            "params": {
+              "v": "welcome"
+            },
+            "eyebrow": "2027",
+            "headline": "A New Year. *A Place to Begin.*",
+            "subline": "Welcome to a new year at RCA Greenville. We’re glad you’re here.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-grv-newyear-2027-community",
+      "name": "New Year 2027: Main Cafeteria",
+      "category": "seasonal",
+      "priority": "normal",
+      "status": "active",
+      "enabled": true,
+      "schedule": {
+        "startsOn": "2026-12-31",
+        "endsOn": "2027-01-03",
+        "everyMin": 30,
+        "dailyFrom": "07:20",
+        "dailyTo": "21:50"
+      },
+      "rotation": {
+        "slideSec": 16,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-cafeteria"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-ACAFE"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-grv-newyear-2027-community",
+          "type": "scene",
+          "title": "A New Year. A Place to Begin.",
+          "durationSec": 23,
+          "props": {
+            "src": "GRVTV-Assets/scenes/new-year-2027/index.html",
+            "params": {
+              "v": "community"
+            },
+            "eyebrow": "2027",
+            "headline": "A New Year. *A Place to Begin.*",
+            "subline": "Welcome to a new year at RCA Greenville. Glad to have you at the table.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-grv-newyear-2027-calm",
+      "name": "New Year 2027: Nursing boards and Work Flex",
+      "category": "seasonal",
+      "priority": "normal",
+      "status": "active",
+      "enabled": true,
+      "schedule": {
+        "startsOn": "2026-12-31",
+        "endsOn": "2027-01-03",
+        "everyMin": 30,
+        "dailyFrom": "07:20",
+        "dailyTo": "21:50"
+      },
+      "rotation": {
+        "slideSec": 16,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-nursing",
+            "p-workflex"
+          ]
+        },
+        "deviceIds": [
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R",
+          "GRVTVA123"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-grv-newyear-2027-calm",
+          "type": "scene",
+          "title": "A New Year. A Place to Begin.",
+          "durationSec": 18,
+          "props": {
+            "src": "GRVTV-Assets/scenes/new-year-2027/index.html",
+            "params": {
+              "v": "calm"
+            },
+            "eyebrow": "2027",
+            "headline": "A New Year. *A Place to Begin.*",
+            "subline": "Welcome to a new year at RCA Greenville. One step at a time.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
+          }
+        }
+      ]
     }
   ]
 }
