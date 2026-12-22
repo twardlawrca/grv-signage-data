@@ -123,7 +123,8 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)",
+   "group": "stove"
   },
   {
    "id": "kitchen-dough-bowl",
@@ -138,7 +139,8 @@
    "motionLevel": "moderate",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)",
+   "group": "dough"
   },
   {
    "id": "kitchen-dough-roll",
@@ -153,7 +155,8 @@
    "motionLevel": "moderate",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)",
+   "group": "dough"
   },
   {
    "id": "kitchen-gas-flame",
@@ -168,7 +171,8 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)",
+   "group": "stove"
   },
   {
    "id": "kitchen-oven-loaf",
@@ -183,7 +187,8 @@
    "motionLevel": "moderate",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)",
+   "group": "dough"
   },
   {
    "id": "kitchen-pepper-steam",
@@ -198,7 +203,8 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)"
+   "master": "1080x1920 (cropped from 4K landscape or 2160 portrait sources; no 4K portrait master exists)",
+   "group": "stove"
   },
   {
    "id": "kitchen-dough-sheet",
@@ -213,7 +219,8 @@
    "motionLevel": "moderate",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists",
+   "group": "dough"
   },
   {
    "id": "kitchen-dough-gloves",
@@ -228,7 +235,8 @@
    "motionLevel": "moderate",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists",
+   "group": "dough"
   },
   {
    "id": "kitchen-tea-steep",
@@ -243,7 +251,8 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists",
+   "group": "drinks"
   },
   {
    "id": "kitchen-parsley",
@@ -258,7 +267,8 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists",
+   "group": "produce"
   },
   {
    "id": "kitchen-dough-fold",
@@ -273,7 +283,8 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists",
+   "group": "dough"
   },
   {
    "id": "kitchen-dough-round",
@@ -288,7 +299,8 @@
    "motionLevel": "moderate",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists",
+   "group": "dough"
   },
   {
    "id": "kitchen-moka-pot",
@@ -303,7 +315,8 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download files (the source pages list 2160-wide originals that were not downloaded); no 4K master exists",
+   "group": "drinks"
   },
   {
    "id": "kitchen-fresh-basket",
@@ -318,14 +331,15 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920, downscaled from the 1440-wide Pexels download file (the source page lists a 2160-wide original that was not downloaded); no 4K master exists"
+   "master": "1080x1920, downscaled from the 1440-wide Pexels download file (the source page lists a 2160-wide original that was not downloaded); no 4K master exists",
+   "group": "produce"
   },
   {
    "id": "kitchen-fresh-produce",
    "kind": "generic",
-   "file": "kitchen-fresh-produce-v1-1080x1920.mp4",
-   "poster": "kitchen-fresh-produce-v1-poster.jpg",
-   "seconds": 13.3,
+   "file": "kitchen-fresh-produce-v2-1080x1920.mp4",
+   "poster": "kitchen-fresh-produce-v2-poster.jpg",
+   "seconds": 13.27,
    "shows": "A slow track over cherry tomatoes, garlic, spring onions, a red pepper and a cut lemon on a slate plate. Licensed stock footage (Pexels License), not RCA's kitchen.",
    "category": "C-fresh-ingredients",
    "subject": "cherry tomatoes, garlic, spring onions, a red pepper and a cut lemon on a slate plate",
@@ -333,7 +347,56 @@
    "motionLevel": "gentle",
    "orientation": "portrait",
    "generic": true,
-   "master": "1080x1920 from a native 1080x1920 Pexels file (50 fps resampled to 30 fps); no 4K master exists"
+   "master": "1080x1920 from a native 1080x1920 Pexels file (50 fps resampled to 30 fps); no 4K master exists",
+   "group": "produce"
+  },
+  {
+   "id": "kitchen-garden-glide",
+   "kind": "generic",
+   "shows": "A slow glide over chickpeas, celery, onion, garlic, a lemon and tomatoes on a table. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "C-fresh-ingredients",
+   "subject": "a glide over celery, onion, garlic, lemon and tomatoes",
+   "visualTone": "natural",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (native source 1080x1920; not upscaled)",
+   "file": "kitchen-garden-glide-v1-1080x1920.mp4",
+   "poster": "kitchen-garden-glide-v1-poster.jpg",
+   "seconds": 13.13,
+   "group": "produce"
+  },
+  {
+   "id": "kitchen-mint-leaves",
+   "kind": "generic",
+   "shows": "Gloved hands picking fresh mint leaves into a white dish. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "C-fresh-ingredients",
+   "subject": "gloved hands picking mint leaves",
+   "visualTone": "natural",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (native source 2160x3840; not upscaled)",
+   "file": "kitchen-mint-leaves-v1-1080x1920.mp4",
+   "poster": "kitchen-mint-leaves-v1-poster.jpg",
+   "seconds": 13.0,
+   "group": "produce"
+  },
+  {
+   "id": "kitchen-pastry-brush",
+   "kind": "generic",
+   "shows": "A brush glazing a twist of dough, then egg wash brushed over rounds of dough. Licensed stock footage (Pexels License), not RCA's kitchen.",
+   "category": "F-finishing",
+   "subject": "pastry brushed before baking",
+   "visualTone": "natural",
+   "motionLevel": "gentle",
+   "orientation": "portrait",
+   "generic": true,
+   "master": "1080x1920 (native source 4K landscape crop + 1080p portrait; not upscaled)",
+   "file": "kitchen-pastry-brush-v1-1080x1920.mp4",
+   "poster": "kitchen-pastry-brush-v1-poster.jpg",
+   "seconds": 11.97,
+   "group": "dough"
   }
  ],
  "base": "https://rca-grv-demo.netlify.app/menu-moments/"
