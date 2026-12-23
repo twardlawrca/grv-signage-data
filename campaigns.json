@@ -5711,6 +5711,181 @@
           }
         }
       ]
+    },
+    {
+      "id": "cmp-osha-bloodborne-pathogens",
+      "name": "Health information · Bloodborne pathogens (OSHA)",
+      "category": "awareness",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-23",
+        "endsOn": "2027-12-31"
+      },
+      "rotation": {
+        "slideSec": 16,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family",
+            "p-outpatient",
+            "p-nursing",
+            "p-workflex"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTVOPLOBBY",
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R",
+          "GRVTVA123"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-osha-bbp-what",
+          "type": "message",
+          "title": "What are bloodborne pathogens?",
+          "durationSec": 15,
+          "props": {
+            "eyebrow": "Health and safety · Source: OSHA",
+            "headline": "What are *bloodborne* *pathogens*?",
+            "subline": "They are germs in human blood that can cause disease. Hepatitis B, hepatitis C and HIV are three of them.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-osha-bbp-how",
+          "type": "list",
+          "title": "How contact with blood can put you at risk",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Health and safety · Source: OSHA",
+            "headline": "When contact with blood can put you *at* *risk*",
+            "subline": "",
+            "style": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "icon": "shield",
+                "title": "It gets in through a cut",
+                "text": "A sharp object with blood on it breaks your skin."
+              },
+              {
+                "icon": "user",
+                "title": "It gets in your eyes, nose or mouth",
+                "text": "Blood splashes on your face."
+              },
+              {
+                "icon": "heart",
+                "title": "It touches broken skin",
+                "text": "An open cut, scrape or sore."
+              }
+            ],
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-osha-bbp-act",
+          "type": "list",
+          "title": "If it happens, act right away",
+          "durationSec": 20,
+          "props": {
+            "eyebrow": "Health and safety · Source: OSHA",
+            "headline": "If it happens, act *right* *away*",
+            "subline": "If you come into contact with someone else’s blood:",
+            "style": "steps",
+            "items": [
+              {
+                "icon": "wave",
+                "title": "Wash with soap and water",
+                "text": "Eyes, nose or mouth: flood with water."
+              },
+              {
+                "icon": "chat",
+                "title": "Tell a staff member now",
+                "text": "Staff: report it to your supervisor."
+              },
+              {
+                "icon": "stethoscope",
+                "title": "Get medical attention",
+                "text": "Do this immediately."
+              }
+            ],
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-osha-bbp-work",
+          "type": "list",
+          "title": "What OSHA requires at work",
+          "durationSec": 18,
+          "props": {
+            "eyebrow": "For staff · Source: OSHA",
+            "headline": "How OSHA’s standard *protects* workers",
+            "subline": "When a job can involve contact with blood, employers must provide:",
+            "style": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "icon": "clipboard",
+                "title": "A written plan to prevent exposure",
+                "text": "OSHA calls it an exposure control plan."
+              },
+              {
+                "icon": "shield",
+                "title": "Protective clothing and equipment",
+                "text": "Safer medical devices are part of it too."
+              },
+              {
+                "icon": "lightbulb",
+                "title": "Training",
+                "text": "How to recognize the risk and work safely."
+              },
+              {
+                "icon": "stethoscope",
+                "title": "Hepatitis B vaccination",
+                "text": "Medical follow-up is covered as well."
+              }
+            ],
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
     }
   ]
 }
