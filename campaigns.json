@@ -5591,6 +5591,89 @@
           }
         }
       ]
+    },
+    {
+      "id": "cmp-rca-2026-wrapped",
+      "name": "RCA 2026 Wrapped · the full video (85.5 s, silent)",
+      "category": "community",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-23",
+        "endsOn": "2027-01-10",
+        "dailyFrom": "07:40",
+        "dailyTo": "21:00",
+        "everyMin": 60
+      },
+      "rotation": {
+        "slideSec": 12,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family",
+            "p-outpatient",
+            "p-nursing",
+            "p-cafeteria",
+            "p-workflex"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTVOPLOBBY",
+          "GRVTV-ACAFE",
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R",
+          "GRVTVA123"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-rca-2026-wrapped-video",
+          "type": "video",
+          "title": "RCA 2026 Wrapped (full reel, 85.5 s, no audio track; 150 = over the 120 s hold limit, so the player waits for the real end)",
+          "durationSec": 150,
+          "props": {
+            "src": "https://rca-grv-demo.netlify.app/rca/rca-2026-wrapped-86s-silent.mp4",
+            "fit": "cover",
+            "posterAsset": {
+              "id": "ast-rca-2026-wrapped-poster",
+              "file": "rca-2026-wrapped-poster.jpg",
+              "sha256": "44f3780994e1ebade97c151be7bafeeff78a6f10a9ce18a5eda3a2f587a4b2a9",
+              "width": 1920,
+              "height": 1080
+            }
+          }
+        }
+      ]
     }
   ]
 }
