@@ -5663,6 +5663,43 @@
           "durationSec": 150,
           "props": {
             "src": "https://rca-grv-demo.netlify.app/rca/rca-2026-wrapped-86s-silent.mp4",
+            "present": {
+              "src": "GRVTV-Assets/video/rca-wrapped-2026-reel-v1.mp4",
+              "left": {
+                "eyebrow": "The year in recovery",
+                "title": [
+                  "2026",
+                  "Wrapped"
+                ],
+                "text": [
+                  "Behind every number",
+                  "is someone who decided",
+                  "they deserved a",
+                  "second chance."
+                ],
+                "foot": "Recovery Centers of America"
+              },
+              "right": {
+                "eyebrow": "A year full of hope",
+                "lead": [
+                  "To our patients,",
+                  "families, alumni",
+                  "and team:"
+                ],
+                "thanks": "Thank you.",
+                "phone": "833-307-3268",
+                "note": [
+                  "We’re here 24/7,",
+                  "including the holidays."
+                ],
+                "foot": "2026 • Year in review"
+              },
+              "card": {
+                "title": "RCA",
+                "sub": "2026 Wrapped",
+                "line": "A year full of hope."
+              }
+            },
             "fit": "cover",
             "posterAsset": {
               "id": "ast-rca-2026-wrapped-poster",
