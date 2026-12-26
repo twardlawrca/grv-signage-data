@@ -1,7 +1,7 @@
 {
   "source": "SC DPH · Georgia DPH · SAMHSA · CDC · U.S. and state government works",
   "license": "https://www.usa.gov/government-copyright",
-  "updated_at": "2026-12-23T23:15:15Z",
+  "updated_at": "2026-12-26T13:27:42Z",
   "items": [
     {
       "text": "DPH Confirms Measles Presence in Greer Wastewater Sample",
@@ -16,22 +16,10 @@
       "day": "2026-12-22"
     },
     {
-      "text": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
-      "meta": "CDC · Dec 22",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767280",
-      "day": "2026-12-22"
-    },
-    {
       "text": "DPH, BHDD Urge South Carolinians to Prioritize Mental Health During the Holidays",
       "meta": "SC DPH · Dec 21",
       "url": "https://dph.sc.gov/news/dph-bhdd-urge-south-carolinians-prioritize-mental-health-during-holidays",
       "day": "2026-12-21"
-    },
-    {
-      "text": "CDC Announces Expansion Updates to Traveler-based Genomic Surveillance Program",
-      "meta": "CDC · Dec 18",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767201",
-      "day": "2026-12-18"
     },
     {
       "text": "DPH News Release - Increasing Flu Activity in Georgia",
