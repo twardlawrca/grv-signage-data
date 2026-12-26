@@ -15,7 +15,7 @@
   "cells": 84
  },
  "validFrom": "2026-10-12",
- "validThrough": "2026-12-27",
+ "validThrough": "2027-01-03",
  "hours": {
   "source": "Tevin Wardlaw (Regional IT), 2026-10-19: breakfast 7-9 AM, lunch 11:30 AM-1:30 PM, dinner 4:30-6 PM; Dietary to confirm",
   "confirmed": false,
@@ -1379,9 +1379,149 @@
      "start": "17:00",
      "end": "18:30"
     }
+   ],
+   "2026-12-28": [
+    {
+     "id": "breakfast",
+     "label": "Breakfast",
+     "start": "07:30",
+     "end": "08:30"
+    },
+    {
+     "id": "lunch",
+     "label": "Lunch",
+     "start": "12:00",
+     "end": "13:00"
+    },
+    {
+     "id": "dinner",
+     "label": "Dinner",
+     "start": "17:00",
+     "end": "18:00"
+    }
+   ],
+   "2026-12-29": [
+    {
+     "id": "breakfast",
+     "label": "Breakfast",
+     "start": "07:30",
+     "end": "08:30"
+    },
+    {
+     "id": "lunch",
+     "label": "Lunch",
+     "start": "12:00",
+     "end": "13:00"
+    },
+    {
+     "id": "dinner",
+     "label": "Dinner",
+     "start": "17:00",
+     "end": "18:00"
+    }
+   ],
+   "2026-12-30": [
+    {
+     "id": "breakfast",
+     "label": "Breakfast",
+     "start": "07:30",
+     "end": "08:30"
+    },
+    {
+     "id": "lunch",
+     "label": "Lunch",
+     "start": "12:00",
+     "end": "13:00"
+    },
+    {
+     "id": "dinner",
+     "label": "Dinner",
+     "start": "17:00",
+     "end": "18:00"
+    }
+   ],
+   "2026-12-31": [
+    {
+     "id": "breakfast",
+     "label": "Breakfast",
+     "start": "07:30",
+     "end": "08:30"
+    },
+    {
+     "id": "lunch",
+     "label": "Lunch",
+     "start": "12:00",
+     "end": "13:00"
+    },
+    {
+     "id": "dinner",
+     "label": "Dinner",
+     "start": "17:00",
+     "end": "18:00"
+    }
+   ],
+   "2027-01-01": [
+    {
+     "id": "breakfast",
+     "label": "Breakfast",
+     "start": "07:30",
+     "end": "08:30"
+    },
+    {
+     "id": "lunch",
+     "label": "Lunch",
+     "start": "12:00",
+     "end": "13:00"
+    },
+    {
+     "id": "dinner",
+     "label": "Dinner",
+     "start": "17:00",
+     "end": "18:00"
+    }
+   ],
+   "2027-01-02": [
+    {
+     "id": "breakfast",
+     "label": "Breakfast",
+     "start": "07:30",
+     "end": "08:30"
+    },
+    {
+     "id": "lunch",
+     "label": "Lunch",
+     "start": "12:00",
+     "end": "13:00"
+    },
+    {
+     "id": "dinner",
+     "label": "Dinner",
+     "start": "17:00",
+     "end": "18:00"
+    }
+   ],
+   "2027-01-03": [
+    {
+     "id": "breakfast",
+     "label": "Breakfast",
+     "start": "07:30",
+     "end": "08:30"
+    },
+    {
+     "id": "lunch",
+     "label": "Lunch",
+     "start": "12:00",
+     "end": "13:00"
+    },
+    {
+     "id": "dinner",
+     "label": "Dinner",
+     "start": "17:00",
+     "end": "18:00"
+    }
    ]
   },
-  "byDateSource": "Unidine weekly sheet (Greenville 2026 Menu 10.22.26.pdf) printed hours, applied per Tevin 2026-10-22 ('yes, use the printed hours'): Week 3 (Oct 22-25) breakfast 7:30-8:30, lunch 12:00-1:00, dinner 5:00-6:00; Week 4 (Oct 26-Nov 1) breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. nov_2-8_2026.pdf (Nov 2-8, applied 2026-10-28 on the same rule): breakfast 7:30-8:30, lunch 12:00-1:00, dinner 5:00-6:00. Nov 8-24.pdf (applied 2026-11-06 on the same rule): Nov 9-14 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30; Nov 16-21 breakfast 8:00-9:00, lunch 12:00-1:00, dinner 5:00-6:00. Sunday columns applied as Nov 15 (page 1 hours) and Nov 22 (page 2 hours). nov 23-29 greenville.pdf (applied 2026-11-23 on the same rule): Nov 23-29 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. nov 30-dec-6 greenville.pdf (applied 2026-11-30 on the same rule): Nov 30-Dec 6 breakfast 7:30-8:30, lunch 12:00-1:00, dinner 5:00-6:00. Dec 7-13.pdf (applied 2026-12-07 on the same rule): Dec 7-13 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. dec 14-26.pdf (applied 2026-12-14 on the same rule): Dec 14-20 breakfast 8:00-9:00, lunch 12:00-1:00, dinner 5:00-6:00; Dec 21-27 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. Dates without a printed sheet use hours.meals."
+  "byDateSource": "Unidine weekly sheet (Greenville 2026 Menu 10.22.26.pdf) printed hours, applied per Tevin 2026-10-22 ('yes, use the printed hours'): Week 3 (Oct 22-25) breakfast 7:30-8:30, lunch 12:00-1:00, dinner 5:00-6:00; Week 4 (Oct 26-Nov 1) breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. nov_2-8_2026.pdf (Nov 2-8, applied 2026-10-28 on the same rule): breakfast 7:30-8:30, lunch 12:00-1:00, dinner 5:00-6:00. Nov 8-24.pdf (applied 2026-11-06 on the same rule): Nov 9-14 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30; Nov 16-21 breakfast 8:00-9:00, lunch 12:00-1:00, dinner 5:00-6:00. Sunday columns applied as Nov 15 (page 1 hours) and Nov 22 (page 2 hours). nov 23-29 greenville.pdf (applied 2026-11-23 on the same rule): Nov 23-29 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. nov 30-dec-6 greenville.pdf (applied 2026-11-30 on the same rule): Nov 30-Dec 6 breakfast 7:30-8:30, lunch 12:00-1:00, dinner 5:00-6:00. Dec 7-13.pdf (applied 2026-12-07 on the same rule): Dec 7-13 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. dec 14-26.pdf (applied 2026-12-14 on the same rule): Dec 14-20 breakfast 8:00-9:00, lunch 12:00-1:00, dinner 5:00-6:00; Dec 21-27 breakfast 7:00-8:30, lunch 11:30-1:00, dinner 5:00-6:30. Dec-28-Jan 3.pdf (applied 2026-12-26 on the same rule): Dec 28-Jan 3 breakfast 7:30-8:30, lunch 12:00-1:00, dinner 5:00-6:00. Dates without a printed sheet use hours.meals."
  },
  "codes": {
   "show": false,
@@ -13278,8 +13418,8 @@
     ],
     "dinner": [
      {
-      "name": "Salisbury Steak",
-      "src": "Salisbury Steak",
+      "name": "Beef Tips with Onions & Gravy",
+      "src": "Beef Tips Onions gravy",
       "kind": "main",
       "codes": [],
       "featured": true
@@ -13444,20 +13584,1007 @@
       "codes": []
      },
      {
-      "name": "Green Bean Casserole",
-      "src": "Green Bean Casserole",
+      "name": "Chef's Choice Vegetable",
+      "src": "Chef’s Choice Veg",
       "kind": "side",
-      "codes": []
-     },
-     {
-      "name": "Rolls",
-      "src": "Rolls",
-      "kind": "bread",
       "codes": []
      },
      {
       "name": "Chef's Choice Dessert",
       "src": "Chef’s Choice Dessert",
+      "kind": "dessert",
+      "codes": []
+     }
+    ]
+   }
+  },
+  "2026-12-28": {
+   "weekday": "Monday",
+   "cycleWeek": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "name": "Scrambled Eggs",
+      "src": "Scrambled Eggs",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Sausage",
+      "src": "Sausage",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Grits",
+      "src": "Grits",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Fresh Fruit",
+      "src": "Fresh Fruit",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Oatmeal",
+      "src": "Oatmeal",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Banana",
+      "src": "Banana",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Wheat Toast",
+      "src": "Wheat Toast",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Coffee Creamer",
+      "src": "Coffee Creamer",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Brown Sugar",
+      "src": "Brown Sugar Condiment",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Grape Jelly",
+      "src": "Grape Jelly",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Salted Margarine",
+      "src": "Salted Margarine",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Orange Juice",
+      "src": "Orange Juice",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Milk",
+      "src": "2% Milk",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Coffee",
+      "src": "Coffee",
+      "kind": "beverage",
+      "codes": []
+     }
+    ],
+    "lunch": [
+     {
+      "name": "Grilled Ham & Cheese Sandwich",
+      "src": "Grilled Ham & Cheese Sandwich",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Tomato Soup",
+      "src": "Tomato Soup",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Chips",
+      "src": "Chips",
+      "kind": "side",
+      "codes": []
+     }
+    ],
+    "dinner": [
+     {
+      "name": "Baked BBQ Chicken",
+      "src": "Baked BBQ Chicken",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Rice",
+      "src": "Rice",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Grilled Zucchini",
+      "src": "Grilled Zucchini",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Garlic Toast",
+      "src": "Garlic Toast",
+      "kind": "bread",
+      "codes": []
+     },
+     {
+      "name": "Cookies",
+      "src": "Cookies",
+      "kind": "dessert",
+      "codes": []
+     }
+    ]
+   }
+  },
+  "2026-12-29": {
+   "weekday": "Tuesday",
+   "cycleWeek": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "name": "Eggs",
+      "src": "Eggs",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Beef Hash",
+      "src": "Beef Hash",
+      "kind": "main",
+      "codes": []
+     },
+     {
+      "name": "Hash Browns",
+      "src": "Hashbrowns",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Grits",
+      "src": "Grits",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Oatmeal",
+      "src": "Oatmeal",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Banana",
+      "src": "Banana",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Wheat Toast",
+      "src": "Wheat Toast",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Coffee Creamer",
+      "src": "Coffee Creamer",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Brown Sugar",
+      "src": "Brown Sugar Condiment",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Grape Jelly",
+      "src": "Grape Jelly",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Salted Margarine",
+      "src": "Salted Margarine",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Orange Juice",
+      "src": "Orange Juice",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Milk",
+      "src": "2% Milk",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Coffee",
+      "src": "Coffee",
+      "kind": "beverage",
+      "codes": []
+     }
+    ],
+    "lunch": [
+     {
+      "name": "Grilled Pork Chop",
+      "src": "Grilled Pork Chop",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Mashed Potatoes",
+      "src": "Mashed",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Brussels Sprouts",
+      "src": "Brussell Sprouts",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Chef's Choice Vegetable",
+      "src": "Chef’s Choice Veg",
+      "kind": "side",
+      "codes": []
+     }
+    ],
+    "dinner": [
+     {
+      "name": "Beef Taco",
+      "src": "Beef Taco",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Rice",
+      "src": "Rice",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Mexican Corn",
+      "src": "Mexican Corn",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Churros",
+      "src": "Churros",
+      "kind": "dessert",
+      "codes": []
+     }
+    ]
+   }
+  },
+  "2026-12-30": {
+   "weekday": "Wednesday",
+   "cycleWeek": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "name": "Scrambled Eggs",
+      "src": "Scrambled Eggs",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Sausage",
+      "src": "Sausage",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Grits",
+      "src": "Grits",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Fresh Fruit",
+      "src": "Fresh fruit",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Oatmeal",
+      "src": "Oatmeal",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Banana",
+      "src": "Banana",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Wheat Toast",
+      "src": "Wheat Toast",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Coffee Creamer",
+      "src": "Coffee Creamer",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Brown Sugar",
+      "src": "Brown Sugar Condiment",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Grape Jelly",
+      "src": "Grape Jelly",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Salted Margarine",
+      "src": "Salted Margarine",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Orange Juice",
+      "src": "Orange Juice",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Milk",
+      "src": "2% Milk",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Coffee",
+      "src": "Coffee",
+      "kind": "beverage",
+      "codes": []
+     }
+    ],
+    "lunch": [
+     {
+      "name": "Roasted Beef",
+      "src": "Roasted Beef",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Roasted Potatoes",
+      "src": "Roasted Potato’s",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Vegetables",
+      "src": "Vegetables",
+      "kind": "side",
+      "codes": []
+     }
+    ],
+    "dinner": [
+     {
+      "name": "Honey Ginger Chicken",
+      "src": "Honey Ginger Chicken",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Fried Rice",
+      "src": "Fried Rice",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Potsticker",
+      "src": "Potsticker",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Asian Vegetables",
+      "src": "Asian Vegetables",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Brownie",
+      "src": "Brownie",
+      "kind": "dessert",
+      "codes": []
+     }
+    ]
+   }
+  },
+  "2026-12-31": {
+   "weekday": "Thursday",
+   "cycleWeek": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "name": "Pancakes",
+      "src": "Pancakes",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Scrambled Eggs",
+      "src": "Scrambled Eggs",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Bacon",
+      "src": "Bacon",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Fresh Fruit",
+      "src": "Fresh Fruit",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Oatmeal",
+      "src": "Oatmeal",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Banana",
+      "src": "Banana",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Wheat Toast",
+      "src": "Wheat Toast",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Coffee Creamer",
+      "src": "Coffee Creamer",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Brown Sugar",
+      "src": "Brown Sugar Condiment",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Grape Jelly",
+      "src": "Grape Jelly",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Salted Margarine",
+      "src": "Salted Margarine",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Orange Juice",
+      "src": "Orange Juice",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Milk",
+      "src": "2% Milk",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Coffee",
+      "src": "Coffee",
+      "kind": "beverage",
+      "codes": []
+     }
+    ],
+    "lunch": [
+     {
+      "name": "Pizza",
+      "src": "Pizza",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Pasta Salad",
+      "src": "Pasta Salad",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Spinach Salad",
+      "src": "Spinach Salad",
+      "kind": "side",
+      "codes": []
+     }
+    ],
+    "dinner": [
+     {
+      "name": "Shepherd's Pie",
+      "src": "Sheppard’s Pie",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Brown Gravy",
+      "src": "Brown Gravy",
+      "kind": "accompaniment",
+      "codes": []
+     },
+     {
+      "name": "Mashed Potatoes",
+      "src": "Mashed",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Cookies",
+      "src": "Cookies",
+      "kind": "dessert",
+      "codes": []
+     }
+    ]
+   }
+  },
+  "2027-01-01": {
+   "weekday": "Friday",
+   "cycleWeek": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "name": "Biscuits & Sausage Gravy",
+      "src": "Biscuits & sausage Gravy",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Turkey Sausage Link",
+      "src": "Turkey Sausage Link",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Scrambled Eggs",
+      "src": "Scrambled Eggs",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Oatmeal",
+      "src": "Oatmeal",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Banana",
+      "src": "Banana",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Wheat Toast",
+      "src": "Wheat Toast",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Coffee Creamer",
+      "src": "Coffee Creamer",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Brown Sugar",
+      "src": "Brown Sugar Condiment",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Grape Jelly",
+      "src": "Grape Jelly",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Salted Margarine",
+      "src": "Salted Margarine",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Orange Juice",
+      "src": "Orange Juice",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Milk",
+      "src": "2% Milk",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Coffee",
+      "src": "Coffee",
+      "kind": "beverage",
+      "codes": []
+     }
+    ],
+    "lunch": [
+     {
+      "name": "Roasted Pork",
+      "src": "Roasted Pork",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Collard Greens",
+      "src": "Collard Greens",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Black-Eyed Peas",
+      "src": "Black-Eye Peas",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Cornbread",
+      "src": "Corn Bread",
+      "kind": "bread",
+      "codes": []
+     }
+    ],
+    "dinner": [
+     {
+      "name": "BBQ Chicken Quarters",
+      "src": "BBQ Chicken Quarters",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Mac & Cheese",
+      "src": "Mac & Cheese",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Roasted Carrots",
+      "src": "Roasted Carrots",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Strawberry Shortcake",
+      "src": "Strawberry Short Cake",
+      "kind": "dessert",
+      "codes": []
+     }
+    ]
+   }
+  },
+  "2027-01-02": {
+   "weekday": "Saturday",
+   "cycleWeek": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "name": "Waffle",
+      "src": "Waffle",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Scrambled Eggs",
+      "src": "Scrambled Eggs",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Ham",
+      "src": "Ham",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Fresh Fruit",
+      "src": "Fresh Fruit",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Oatmeal",
+      "src": "Oatmeal",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Banana",
+      "src": "Banana",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Wheat Toast",
+      "src": "Wheat Toast",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Coffee Creamer",
+      "src": "Coffee Creamer",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Brown Sugar",
+      "src": "Brown Sugar Condiment",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Grape Jelly",
+      "src": "Grape Jelly",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Salted Margarine",
+      "src": "Salted Margarine",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Orange Juice",
+      "src": "Orange Juice",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Milk",
+      "src": "2% Milk",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Coffee",
+      "src": "Coffee",
+      "kind": "beverage",
+      "codes": []
+     }
+    ],
+    "lunch": [
+     {
+      "name": "Burgers",
+      "src": "Burgers",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Fries",
+      "src": "Fries",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Slaw",
+      "src": "Slaw",
+      "kind": "side",
+      "codes": []
+     }
+    ],
+    "dinner": [
+     {
+      "name": "Chef's Choice Pasta",
+      "src": "Chef’s Choice Pasta",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Chef's Choice Vegetable",
+      "src": "Chef’s choice Veg",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Garlic Toast",
+      "src": "Garlic Toast",
+      "kind": "bread",
+      "codes": []
+     },
+     {
+      "name": "Oreo Brownie Cake",
+      "src": "Oreo Brownie Cake",
+      "kind": "dessert",
+      "codes": []
+     }
+    ]
+   }
+  },
+  "2027-01-03": {
+   "weekday": "Sunday",
+   "cycleWeek": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "name": "Western Omelet",
+      "src": "Western Omelet",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Hash Browns",
+      "src": "Hashbrowns",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Sausage Links",
+      "src": "Sausage links",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Oatmeal",
+      "src": "Oatmeal",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Banana",
+      "src": "Banana",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Wheat Toast",
+      "src": "Wheat Toast",
+      "kind": "staple",
+      "codes": []
+     },
+     {
+      "name": "Coffee Creamer",
+      "src": "Coffee Creamer",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Brown Sugar",
+      "src": "Brown Sugar Condiment",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Grape Jelly",
+      "src": "Grape Jelly",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Salted Margarine",
+      "src": "Salted Margarine",
+      "kind": "condiment",
+      "codes": []
+     },
+     {
+      "name": "Orange Juice",
+      "src": "Orange Juice",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Milk",
+      "src": "2% Milk",
+      "kind": "beverage",
+      "codes": []
+     },
+     {
+      "name": "Coffee",
+      "src": "Coffee",
+      "kind": "beverage",
+      "codes": []
+     }
+    ],
+    "lunch": [
+     {
+      "name": "Cranberry Glazed Chicken",
+      "src": "Cranberry Glazed Chicken",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Roasted Sweet Potatoes",
+      "src": "Roasted Sweet Potatoes",
+      "kind": "side",
+      "codes": []
+     },
+     {
+      "name": "Green Beans",
+      "src": "Green Beans",
+      "kind": "side",
+      "codes": []
+     }
+    ],
+    "dinner": [
+     {
+      "name": "Shrimp & Sausage Jambalaya",
+      "src": "Jambalaya Shrimp & Sausage",
+      "kind": "main",
+      "codes": [],
+      "featured": true
+     },
+     {
+      "name": "Hushpuppies",
+      "src": "Hushpuppies",
+      "kind": "bread",
+      "codes": []
+     },
+     {
+      "name": "Banana Cake",
+      "src": "Banana Cake",
       "kind": "dessert",
       "codes": []
      }
@@ -13618,6 +14745,31 @@
    "dates": "2026-12-20",
    "change": "lunch: 'Pretzel & Mustard' + 'Dumplings' (one dish printed over two lines on dec 14-26.pdf) -> one side 'Pretzel & Mustard Dumplings'",
    "evidence": "Dietary's laminated German Christmas Meal card: 'Pretzel-and-Mustard Dumplings'"
+  },
+  {
+   "at": "2026-12-26",
+   "by": "Tevin Wardlaw (Regional IT): 'GRV MENU TVs December 28th - Jan 3rd'",
+   "file": "Dec-28-Jan 3.pdf",
+   "sha256": "ca4d5c049c74d3d17c73b45cc414098c59b3f1e96e98f007f449fe72fb2995e9",
+   "source": "Unidine weekly menu, page 3 of 5, Monday..Sunday, footer 'Dec 28 – Jan 3'",
+   "dates": "2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03",
+   "mapping": "Monday..Sunday = 2026-12-28..2027-01-03 (footer and file name agree)",
+   "kept": "everyday breakfast items from the 2026-10-12 Dietary menu; no drink at lunch or dinner (tea removed 2026-10-28)",
+   "rows": "no Alternatives row and no Soup row on this sheet: no staples at lunch this week; Dessert row = dinner dessert",
+   "note": "display names follow the Nov 30 sheet where the dish repeats; theme logos and the 'New Years Day' banner are not menu items and are not shown",
+   "printedHours": {
+    "sheet": "Breakfast 7:30-8:30 am, Lunch 12:00-1:00 pm, Dinner 5:00-6:00 pm",
+    "applied": true,
+    "where": "hours.byDate (timing only; never shown on screen)"
+   }
+  },
+  {
+   "at": "2026-12-26",
+   "by": "Tevin Wardlaw (Regional IT): updated Dec 21 - 27 page in the menu PDF he sent",
+   "file": "Dec-28-Jan 3.pdf (page 2)",
+   "sha256": "ca4d5c049c74d3d17c73b45cc414098c59b3f1e96e98f007f449fe72fb2995e9",
+   "dates": "2026-12-26, 2026-12-27",
+   "change": "Dec 26 dinner 'Salisbury Steak' -> 'Beef Tips Onions gravy'; Dec 27 dinner 'Green Bean Casserole' + 'Rolls' -> 'Chef's Choice Veg'"
   }
  ]
 }
