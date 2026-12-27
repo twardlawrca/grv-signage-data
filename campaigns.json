@@ -5886,6 +5886,191 @@
           }
         }
       ]
+    },
+    {
+      "id": "cmp-rca-kwanzaa-2026-lobby",
+      "name": "Happy Kwanzaa (Lobby)",
+      "category": "seasonal",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-26",
+        "endsOn": "2027-01-01"
+      },
+      "rotation": {
+        "slideSec": 16,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-outpatient"
+          ]
+        },
+        "deviceIds": [
+          "GRVTV-LOBBY",
+          "GRVTVOPLOBBY"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-rca-kwanzaa-2026-lobby-cover",
+          "type": "image",
+          "title": "Happy Kwanzaa",
+          "durationSec": 18,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-kwanzaa-2026-photo",
+              "file": "kwanzaa-2026-photo.jpg",
+              "sha256": "18830a4309bb975e501c4bf85d086c09e27dcaaf8afde0b170bbfd2000e3110c",
+              "width": 912,
+              "height": 1216
+            },
+            "eyebrow": "From all of us at RCA",
+            "headline": "Happy *Kwanzaa*",
+            "subline": "We wish all who celebrate a meaningful week filled with unity, reflection, purpose, and connection with family and community.",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-rca-kwanzaa-2026-lobby-hope",
+          "type": "message",
+          "title": "Unity, purpose, and hope",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Happy Kwanzaa",
+            "headline": "May this season inspire *unity,* *purpose,* *and* *hope* for the future.",
+            "subline": "May this season be a time to honor the past, celebrate the present, and look toward the future with hope.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-rca-kwanzaa-2026-lobby-call",
+          "type": "message",
+          "title": "Call 833-30-RECOVERY",
+          "durationSec": 14,
+          "props": {
+            "headline": "*833-30-RECOVERY*",
+            "subline": "If you or someone you love is struggling with substance use, call us today: 833‑307‑3268 · RecoveryCentersofAmerica.com",
+            "align": "center",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-rca-kwanzaa-2026",
+      "name": "Happy Kwanzaa (Family Rooms, Cafeteria, nursing, Work Flex)",
+      "category": "seasonal",
+      "priority": "normal",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-26",
+        "endsOn": "2027-01-01"
+      },
+      "rotation": {
+        "slideSec": 16,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-family",
+            "p-cafeteria",
+            "p-nursing",
+            "p-workflex"
+          ]
+        },
+        "deviceIds": [
+          "GRVTVFAMRM01",
+          "GRVTVFAMRM02",
+          "GRVTV-ACAFE",
+          "GRVTVA229L",
+          "GRVTVA229R",
+          "GRVTVA325L",
+          "GRVTVA325R",
+          "GRVTVB315L",
+          "GRVTVB315R",
+          "GRVTVB415L",
+          "GRVTVB415R",
+          "GRVTVB515L",
+          "GRVTVB515R",
+          "GRVTVB615L",
+          "GRVTVB615R",
+          "GRVTVA123"
+        ],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-rca-kwanzaa-2026-cover",
+          "type": "image",
+          "title": "Happy Kwanzaa",
+          "durationSec": 18,
+          "props": {
+            "layout": "feature",
+            "asset": {
+              "id": "ast-kwanzaa-2026-photo",
+              "file": "kwanzaa-2026-photo.jpg",
+              "sha256": "18830a4309bb975e501c4bf85d086c09e27dcaaf8afde0b170bbfd2000e3110c",
+              "width": 912,
+              "height": 1216
+            },
+            "eyebrow": "From all of us at RCA",
+            "headline": "Happy *Kwanzaa*",
+            "subline": "We wish all who celebrate a meaningful week filled with unity, reflection, purpose, and connection with family and community.",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        },
+        {
+          "id": "cnt-rca-kwanzaa-2026-hope",
+          "type": "message",
+          "title": "Unity, purpose, and hope",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Happy Kwanzaa",
+            "headline": "May this season inspire *unity,* *purpose,* *and* *hope* for the future.",
+            "subline": "May this season be a time to honor the past, celebrate the present, and look toward the future with hope.",
+            "align": "left",
+            "theme": "navy",
+            "accent": "gold"
+          }
+        }
+      ]
     }
   ]
 }
