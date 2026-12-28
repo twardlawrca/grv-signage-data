@@ -4651,6 +4651,7 @@
     },
     {
       "id": "cmp-grv-relias-training-due-2026",
+      "enabled": false,
       "name": "Relias 2026 compliance training due Dec 31 (staff)",
       "category": "employee",
       "priority": "normal",
@@ -6068,6 +6069,163 @@
             "align": "left",
             "theme": "navy",
             "accent": "gold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-grv-relias-deadline-2026-visitors",
+      "name": "Finish 2026 Strong: visitor screens",
+      "category": "employee",
+      "priority": "high",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-28",
+        "endsOn": "2026-12-31",
+        "endsAt": "23:59",
+        "everyMin": 30,
+        "dailyFrom": "00:05"
+      },
+      "rotation": {
+        "slideSec": 22,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-lobby",
+            "p-family",
+            "p-cafeteria",
+            "p-nursing",
+            "p-workflex",
+            "p-outpatient"
+          ]
+        },
+        "deviceIds": [],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-relias-deadline-due-v",
+          "type": "scene",
+          "title": "Finish 2026 Strong",
+          "durationSec": 22,
+          "props": {
+            "src": "GRVTV-Assets/scenes/relias-deadline-2026/index.html",
+            "params": {
+              "v": "due",
+              "dur": "22",
+              "pub": "1"
+            },
+            "eyebrow": "Staff Announcement",
+            "headline": "Finish 2026 *Strong.*",
+            "subline": "Complete your required Relias training by Thursday, December 31, 2026. Due {days}.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
+          }
+        },
+        {
+          "id": "cnt-relias-deadline-how-v",
+          "type": "scene",
+          "title": "Log in to Relias",
+          "durationSec": 22,
+          "props": {
+            "src": "GRVTV-Assets/scenes/relias-deadline-2026/index.html",
+            "params": {
+              "v": "how",
+              "dur": "22",
+              "pub": "1"
+            },
+            "eyebrow": "Staff Announcement",
+            "headline": "Log in to *Relias.*",
+            "subline": "Go to Assignments, then Training Plans. Complete your training today. Due {days}.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmp-grv-relias-deadline-2026-2b",
+      "name": "Finish 2026 Strong: Floor 2B",
+      "category": "employee",
+      "priority": "high",
+      "status": "active",
+      "schedule": {
+        "startsOn": "2026-12-28",
+        "endsOn": "2026-12-31",
+        "endsAt": "23:59",
+        "everyMin": 30,
+        "dailyFrom": "00:05"
+      },
+      "rotation": {
+        "slideSec": 22,
+        "defaultSec": 180,
+        "includeDefault": true
+      },
+      "targets": {
+        "rule": {
+          "mode": "select",
+          "facilityIds": [
+            "grv"
+          ],
+          "buildingIds": [],
+          "unitIds": [],
+          "unitKinds": [],
+          "profileIds": [
+            "p-wayfinding"
+          ]
+        },
+        "deviceIds": [],
+        "facilityCodes": [
+          "GRV"
+        ],
+        "buildingCodes": [],
+        "unitCodes": []
+      },
+      "organization": "Recovery Centers of America",
+      "slides": [
+        {
+          "id": "cnt-relias-deadline-due-v-2b",
+          "type": "message",
+          "title": "Finish 2026 Strong",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Staff Announcement",
+            "headline": "Finish 2026 *Strong.*",
+            "subline": "Complete your required Relias training by Thursday, December 31, 2026. Due {days}.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
+          }
+        },
+        {
+          "id": "cnt-relias-deadline-how-v-2b",
+          "type": "message",
+          "title": "Log in to Relias",
+          "durationSec": 16,
+          "props": {
+            "eyebrow": "Staff Announcement",
+            "headline": "Log in to *Relias.*",
+            "subline": "Go to Assignments, then Training Plans. Complete your training today. Due {days}.",
+            "theme": "navy",
+            "accent": "gold",
+            "align": "left"
           }
         }
       ]
