@@ -1,6 +1,6 @@
 {
   "source": "U.S. Bureau of Labor Statistics · Federal Reserve Board · U.S. Energy Information Administration",
-  "updated_at": "2026-12-28T22:43:52Z",
+  "updated_at": "2026-12-29T20:10:35Z",
   "items": [
     {
       "key": "unemployment",
@@ -46,14 +46,14 @@
       "key": "gas",
       "label": "Regular gas",
       "value": "$3.32",
-      "raw": 3.324,
-      "asof": "Week of December 21",
-      "asofDate": "2026-12-21",
-      "delta": "0.07 from last week",
+      "raw": 3.318,
+      "asof": "Week of December 28",
+      "asofDate": "2026-12-28",
+      "delta": "0.01 from last week",
       "dir": "down",
       "note": "Lower Atlantic $3.12 · EIA, U.S. average",
-      "prev": 3.393,
-      "prevDate": "2026-12-14"
+      "prev": 3.324,
+      "prevDate": "2026-12-21"
     }
   ]
 }
