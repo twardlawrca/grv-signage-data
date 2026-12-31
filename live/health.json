@@ -1,19 +1,19 @@
 {
   "source": "SC DPH · Georgia DPH · SAMHSA · CDC · U.S. and state government works",
   "license": "https://www.usa.gov/government-copyright",
-  "updated_at": "2026-12-29T20:10:37Z",
+  "updated_at": "2026-12-31T19:59:19Z",
   "items": [
+    {
+      "text": "NOA - Chapter 511-5-11 Revision to Medical Cannabis Patient Registry",
+      "meta": "Georgia DPH · Dec 31",
+      "url": "https://dph.georgia.gov/notices-regs-and-rule-making/2026-12-31/noa-chapter-511-5-11-revision-medical-cannabis-patient",
+      "day": "2026-12-31"
+    },
     {
       "text": "Rabid Bat Confirmed in York County; Three People and Four Pets Exposed",
       "meta": "SC DPH · Dec 29",
       "url": "https://dph.sc.gov/news/rabid-bat-confirmed-york-county-three-people-and-four-pets-exposed",
       "day": "2026-12-29"
-    },
-    {
-      "text": "Georgia DPH Awarded $2.4 Million for Injury Prevention",
-      "meta": "Georgia DPH · Dec 22",
-      "url": "https://dph.georgia.gov/press-releases/2026-12-22/georgia-dph-awarded-24-million-injury-prevention",
-      "day": "2026-12-22"
     },
     {
       "text": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
@@ -28,16 +28,16 @@
       "day": "2026-12-29"
     },
     {
+      "text": "Georgia DPH Awarded $2.4 Million for Injury Prevention",
+      "meta": "Georgia DPH · Dec 22",
+      "url": "https://dph.georgia.gov/press-releases/2026-12-22/georgia-dph-awarded-24-million-injury-prevention",
+      "day": "2026-12-22"
+    },
+    {
       "text": "CDC Announces Expansion Updates to Traveler-based Genomic Surveillance Program",
       "meta": "CDC · Dec 18",
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767201",
       "day": "2026-12-18"
-    },
-    {
-      "text": "DPH News Release - Increasing Flu Activity in Georgia",
-      "meta": "Georgia DPH · Dec 15",
-      "url": "https://dph.georgia.gov/press-releases/2026-12-15/dph-news-release-increasing-flu-activity-georgia",
-      "day": "2026-12-15"
     }
   ]
 }
